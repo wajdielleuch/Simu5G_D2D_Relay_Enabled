@@ -1,2 +1,8 @@
 # Simu5G_D2D_Relay_Enabled
 Extension of Simu5G library enabling D2D communication based on relays
+
+## License
+This project is based on OMNeT++ and Simu5G, which are released under the Academic Public License (APL).  
+Accordingly, this code is also released under the APL.  
+Use is restricted to non-commercial academic purposes.  
+See the [OMNeT++ license](https://omnetpp.org/license/) for more details.
