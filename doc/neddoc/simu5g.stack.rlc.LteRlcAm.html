@@ -1,0 +1,432 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteRlcAm</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteRlcAm</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack_rlc">simu5g.stack.rlc</a></p>
+<h2 class="comptitle" style="float: left;">LteRlcAm</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_lte_rlc_am.html">C++ definition</a></p>
+
+<p>AM Module for the RLC layer of LTE Stack.</p>
+<img src="simu5g.stack.rlc.LteRlcAm-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.stack.rlc.LteRlcAm.html" title="LteRlcAm" alt="LteRlcAm" coords="0,34,109,74">
+</map>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">LteRlc</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Compound module for the RLC layer of LTE Stack.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/wheelbarrow</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>AM_Sap_up</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>AM_Sap_down</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>Gate to RLC Mux</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcThroughputUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellThroughputUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduDelayDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellPacketLossUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcDelayDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduPacketLossUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduThroughputUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcThroughputDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossTotal</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellThroughputDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellPacketLossDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduDelayUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcDelayUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduPacketLossDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduThroughputDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossUl</td>
+      <td>rlc Packet Loss</td>
+      <td>rlcPacketLossUl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcThroughputUl</td>
+      <td>Throughput at the rlc layer UL</td>
+      <td>rlcThroughputUl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellThroughputUl</td>
+      <td>Cell Throughput at the rlc layer UL</td>
+      <td>rlcCellThroughputUl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduDelayDl</td>
+      <td>Delay at the rlc layer UL</td>
+      <td>rlcPduDelayDl</td>
+      <td>mean</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellPacketLossUl</td>
+      <td>rlc Cell Packet Loss</td>
+      <td>rlcCellPacketLossUl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcDelayDl</td>
+      <td>Delay at the rlc layer UL</td>
+      <td>rlcDelayDl</td>
+      <td>mean</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduPacketLossUl</td>
+      <td>rlc Packet Loss</td>
+      <td>rlcPduPacketLossUl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduThroughputUl</td>
+      <td>Throughput at the rlc layer UL</td>
+      <td>rlcPduThroughputUl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcThroughputDl</td>
+      <td>Throughput at the rlc layer DL</td>
+      <td>rlcThroughputDl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossTotal</td>
+      <td>rlc Packet Loss</td>
+      <td>rlcPacketLossTotal</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellThroughputDl</td>
+      <td>Cell Throughput at the rlc layer DL</td>
+      <td>rlcCellThroughputDl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcCellPacketLossDl</td>
+      <td>rlc Cell Packet Loss</td>
+      <td>rlcCellPacketLossDl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPacketLossDl</td>
+      <td>rlc Packet Loss</td>
+      <td>rlcPacketLossDl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduDelayUl</td>
+      <td>Delay at the rlc layer UL</td>
+      <td>rlcPduDelayUl</td>
+      <td>mean</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcDelayUl</td>
+      <td>Delay at the rlc layer UL</td>
+      <td>rlcDelayUl</td>
+      <td>mean</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduPacketLossDl</td>
+      <td>rlc Packet Loss</td>
+      <td>rlcPduPacketLossDl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>rlcPduThroughputDl</td>
+      <td>Throughput at the rlc layer DL</td>
+      <td>rlcPduThroughputDl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// AM Module for the RLC layer of LTE Stack.
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteRlcAm</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/wheelbarrow&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcDelayDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcDelayDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcDelayDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcThroughputDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcThroughputDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the rlc layer DL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcThroughputDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcDelayUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcDelayUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcDelayUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcThroughputUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcThroughputUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcThroughputUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduDelayDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduDelayDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduDelayDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduThroughputDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduThroughputDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the rlc layer DL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduThroughputDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduDelayUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduDelayUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduDelayUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduThroughputUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduThroughputUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduThroughputUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellThroughputUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellThroughputUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Cell Throughput at the rlc layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcCellThroughputUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellThroughputDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellThroughputDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Cell Throughput at the rlc layer DL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcCellThroughputDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellPacketLossDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellPacketLossDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Cell Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcCellPacketLossDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellPacketLossUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcCellPacketLossUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Cell Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcCellPacketLossUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPacketLossUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPacketLossDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossTotal</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPacketLossTotal</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPacketLossTotal&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduPacketLossUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduPacketLossUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduPacketLossUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduPacketLossDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">rlcPduPacketLossDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlc Packet Loss&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;rlcPduPacketLossDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Gates connecting RLC and AM
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">AM_Sap_up</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// Gate to PDCP
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">AM_Sap_down</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// Gate to RLC Mux
+</span><span style="color: #000000; ">}
+
+</span></pre>
+File: <a href="src-stack-rlc-LteRlcAm.ned.html">src/stack/rlc/LteRlcAm.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

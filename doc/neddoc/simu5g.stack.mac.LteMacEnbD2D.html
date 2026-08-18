@@ -1,0 +1,534 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteMacEnbD2D</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteMacEnbD2D</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack_mac">simu5g.stack.mac</a></p>
+<h2 class="comptitle" style="float: left;">LteMacEnbD2D</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_lte_mac_enb_d2_d.html">C++ definition</a></p>
+
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> MAC layer of LTE stack with support for D2D-capable UEs</p>
+<img src="simu5g.stack.mac.LteMacEnbD2D-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.stack.mac.LteMacEnbD2D.html" title="LteMacEnbD2D" alt="LteMacEnbD2D" coords="0,34,149,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.mac.LteMacEnbD2D-inheritance.svg"></object>
+<h3 class="subtitle">Known subclasses</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.NRMacGnb" href="simu5g.stack.mac.NRMacGnb.html">NRMacGnb</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p>NR MAC module of the gNB</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMacEnb" href="simu5g.stack.mac.LteMacEnb.html">LteMacEnb</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> MAC layer of LTE stack</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceName</td>
+      <td>string</td>
+      <td>"cellular"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>muMimo</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>harqProcesses</td>
+      <td>int</td>
+      <td>8</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>maxHarqRtx</td>
+      <td>int</td>
+      <td>3</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>harqFbEvaluationTimer</td>
+      <td>int</td>
+      <td>4</td>
+      <td>
+<p>number of slots for sending back HARQ FB</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>statDisplay</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>amcType</td>
+      <td>string</td>
+      <td>"LteAmc"</td>
+      <td>
+<p>AMC Type:  "LteAmc", "NRAmc"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>amcMode</td>
+      <td>string</td>
+      <td>"AUTO"</td>
+      <td>
+<p>AMC Mode:  "auto", "piloted", "multi", "das", "D2D"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>muMimoMinDistance</td>
+      <td>int</td>
+      <td>50</td>
+      <td>
+<p>Min disance used to pair two MuMimo UE</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>rbAllocationType</td>
+      <td>string</td>
+      <td>"localized"</td>
+      <td>
+<p>resource allocation type ("distributed" or "localized")</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>summaryLowerBound</td>
+      <td>double</td>
+      <td>5ms</td>
+      <td>
+<p>summary feedback confidence function lower bound</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>summaryUpperBound</td>
+      <td>double</td>
+      <td>20ms</td>
+      <td>
+<p>summary feedback confidence function upper bound</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>fbhbCapacityDl</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in DL (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>fbhbCapacityUl</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in UL (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>fbhbCapacityD2D</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in D2D (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>pmiWeight</td>
+      <td>double</td>
+      <td>0.0</td>
+      <td>
+<p>wideband PMI generation parameter (0.0 means "use the mean value" )</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>cqiWeight</td>
+      <td>double</td>
+      <td>0.0</td>
+      <td>
+<p>wideband CQI generation parameter (0.0 means "use the mean value" )</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>eNodeBCount</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>number of eNodeBs - set to 0 if unknown</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>schedulingDisciplineDl</td>
+      <td>string</td>
+      <td>"MAXCI"</td>
+      <td>
+<p>Scheduling discipline. See LteCommon.h for discipline meaning.</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>schedulingDisciplineUl</td>
+      <td>string</td>
+      <td>"MAXCI"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>pfAlpha</td>
+      <td>double</td>
+      <td>0.95</td>
+      <td>
+<p>Proportional Fair parameters</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>pilotMode</td>
+      <td>string</td>
+      <td>"ROBUST_CQI"</td>
+      <td>
+<p>one of MIN_CQI, MAX_CQI, AVG_CQI, ROBUST_CQI</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>usePreconfiguredTxParams</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dCqi</td>
+      <td>int</td>
+      <td>7</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>reuseD2D</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>frequency reuse parameters</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>reuseD2DMulti</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>conflictGraphUpdatePeriod</td>
+      <td>double</td>
+      <td>1s</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>conflictGraphThreshold</td>
+      <td>double</td>
+      <td>90</td>
+      <td>
+<p>CG thresholds can be defined in either dBm or meters
+if distances are set to -1.0, then dBm thresholds are used,
+otherwise distances have priority on dBm thresholds</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>conflictGraphD2DInterferenceRadius</td>
+      <td>double</td>
+      <td>-1.0m</td>
+      <td>
+<p>meters</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>conflictGraphD2DMultiTxRadius</td>
+      <td>double</td>
+      <td>-1.0m</td>
+      <td>
+<p>meters</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>conflictGraphD2DMultiInterferenceRadius</td>
+      <td>double</td>
+      <td>-1.0m</td>
+      <td>
+<p>meters</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>msHarqInterrupt</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>handling of D2D mode switch</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>msClearRlcBuffer</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/mac</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>LteMacEnbD2D</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>RLC_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>RLC to MAC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>MAC_to_RLC</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to RLC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>PHY_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>PHY to MAC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>MAC_to_PHY</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to PHY</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputD2D</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossD2D</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputD2D</td>
+      <td>Cell Throughput at the MAC layer D2D</td>
+      <td>macCellThroughputD2D</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossD2D</td>
+      <td>Mac Cell Packet Loss D2D</td>
+      <td>macCellPacketLossD2D</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// eNodeB MAC layer of LTE stack with support for D2D-capable UEs
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacEnbD2D</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacEnb</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteMacEnbD2D&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">usePreconfiguredTxParams</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">d2dCqi</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">7</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// frequency reuse parameters
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">reuseD2D</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">reuseD2DMulti</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">conflictGraphUpdatePeriod</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">s</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">1</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// CG thresholds can be defined in either dBm or meters
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">// if distances are set to -1.0, then dBm thresholds are used,
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">// otherwise distances have priority on dBm thresholds
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">conflictGraphThreshold</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">90</span><span style="color: #000000; ">);                       </span><span style="color: #808080; font-style: italic; ">// dBm
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">conflictGraphD2DInterferenceRadius</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">m</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(-</span><span style="color: #008000; ">1</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">m</span><span style="color: #000000; ">);         </span><span style="color: #808080; font-style: italic; ">// meters
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">conflictGraphD2DMultiTxRadius</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">m</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(-</span><span style="color: #008000; ">1</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">m</span><span style="color: #000000; ">);              </span><span style="color: #808080; font-style: italic; ">// meters
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">conflictGraphD2DMultiInterferenceRadius</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">m</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(-</span><span style="color: #008000; ">1</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">m</span><span style="color: #000000; ">);    </span><span style="color: #808080; font-style: italic; ">// meters
+</span><span style="color: #000000; ">
+        </span><span style="color: #808080; font-style: italic; ">// handling of D2D mode switch
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">msHarqInterrupt</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">msClearRlcBuffer</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputD2D</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputD2D</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Cell Throughput at the MAC layer D2D&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellThroughputD2D&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossD2D</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossD2D</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac Cell Packet Loss D2D&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellPacketLossD2D&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+}
+</span></pre>
+File: <a href="src-stack-mac-LteMacEnbD2D.ned.html">src/stack/mac/LteMacEnbD2D.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

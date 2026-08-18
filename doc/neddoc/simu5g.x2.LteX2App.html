@@ -1,0 +1,588 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteX2App</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteX2App</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_x2">simu5g.x2</a></p>
+<h2 class="comptitle" style="float: left;">LteX2App</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00ff0040;">
+    <span class="mdl-chip__text">compound module</span>
+</span><div style="clear: both;"/>
+
+<p><a title="simu5g.x2.LteX2App" href="simu5g.x2.LteX2App.html">LteX2App</a></p>
+<p>This module represents the X2 application, which works on top of the
+Sctp transport protocol (see 3GPP TS 36.423)
+It contains two submodules:</p>
+  <ul><li>a server that sends data to the peering X2App</li>
+  <li>a client that receive data from the peering X2App</li></ul>
+<p>An <a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> has one X2App module for each peering <a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> (see <a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a>.ned).
+Since Sctp is connection-oriented, the client submodule starts the association
+by sending INIT message at given time instant (configurable from .ini) to the
+peer's server module.
+Once the connection has been established, the server submodule receives messages
+from the X2 Manager and send them to the peer (via Sctp). The client submodule receives the
+message and forward it to the X2 Manager for processing.</p>
+<img src="simu5g.x2.LteX2App-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.x2.X2AppClient.html" title="X2AppClient" alt="X2AppClient" coords="103,120,147,184">
+<area shape="rect" href="simu5g.x2.X2AppServer.html" title="X2AppServer" alt="X2AppServer" coords="196,120,240,184">
+</map>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.x2.LteX2App-usage.svg"></object>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> Module</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/app;bgb=258,148</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>sctpIn [ ]</td>
+      <td>input</td>
+      <td>2</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>sctpOut [ ]</td>
+      <td>output</td>
+      <td>2</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>x2ManagerIn</td>
+      <td>input</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>x2ManagerOut</td>
+      <td>output</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Unassigned submodule parameters</h3>
+<table class="deepparamstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.localAddress</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>comma separated list of addresses</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.localPort</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>port number to listen on</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.connectAddress</td>
+      <td>string</td>
+      <td></td>
+      <td>
+<p>server address (may be symbolic)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.connectPort</td>
+      <td>int</td>
+      <td>5000</td>
+      <td>
+<p>port number to connect to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.startTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time first session begins</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.numRequestsPerSession</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+<p>number of requests sent per session</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.numPacketsToReceive</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.requestLength</td>
+      <td>int</td>
+      <td>1452</td>
+      <td>
+<p>length of a request (bytes)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.thinkTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time gap between requests</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.waitToClose</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time to wait between last message sent and abort</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.reconnectInterval</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>if connection breaks, waits this much before trying to reconnect</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.inboundStreams</td>
+      <td>int</td>
+      <td>17</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.outboundStreams</td>
+      <td>int</td>
+      <td>1</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.echo</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>echoes received packages when true</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.ordered</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.queueSize</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.prMethod</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>0=NONE, 1=PR_TTL, 2=PR_RTX, 3=PR_PRIO, 4=PR_STRRST</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.prValue</td>
+      <td>double</td>
+      <td>0</td>
+      <td>
+<p>for PR-SCTP</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamReset</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamRequestTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamResetType</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>NO_RESET=5, RESET_OUTGOING=6, RESET_INCOMING=7, RESET_BOTH=8, SSN_TSN=9</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamToReset</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.stopTime</td>
+      <td>double</td>
+      <td>-1s</td>
+      <td>
+<p>time of finishing sending, negative values mean forever</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.primaryTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.newPrimary</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamRequestLengths</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamRequestRatio</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.streamPriorities</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">client</a>.finishEndsSimulation</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.localAddress</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>comma separated list of addresses</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.localPort</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>port number to listen on</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.echo</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>echoes received packages when true</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.echoDelay</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.delayFirstRead</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.readingInterval</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.messagesToPush</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.numPacketsToSendPerClient</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>number of requests sent per session</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.numPacketsToReceivePerClient</td>
+      <td>int</td>
+      <td>1</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.requestLength</td>
+      <td>int</td>
+      <td>1452</td>
+      <td>
+<p>length of a request (bytes)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.thinkTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time gap between requests</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.waitToClose</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time to wait between last message sent and abort</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.finishEndsSimulation</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.ordered</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.inboundStreams</td>
+      <td>int</td>
+      <td>17</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.outboundStreams</td>
+      <td>int</td>
+      <td>1</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.queueSize</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.prMethod</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>0=NONE, 1=PR_TTL, 2=PR_RTX, 3=PR_PRIO, 4=PR_STRRST</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.prValue</td>
+      <td>double</td>
+      <td>0</td>
+      <td>
+<p>for PR-SCTP</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.streamReset</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.streamRequestTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.streamToReset</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.X2AppServer" href="simu5g.x2.X2AppServer.html">server</a>.streamPriorities</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">// LteX2App
+//
+// This module represents the X2 application, which works on top of the
+// Sctp transport protocol (see 3GPP TS 36.423)
+// It contains two submodules:
+// - a server that sends data to the peering X2App
+// - a client that receive data from the peering X2App
+//
+// An eNodeB has one X2App module for each peering eNodeB (see eNodeB.ned).
+// Since Sctp is connection-oriented, the client submodule starts the association
+// by sending INIT message at given time instant (configurable from .ini) to the
+// peer's server module.
+// Once the connection has been established, the server submodule receives messages
+// from the X2 Manager and send them to the peer (via Sctp). The client submodule receives the
+// message and forward it to the X2 Manager for processing.
+//
+</span><span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteX2App</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/app;bgb=258,148&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">sctpIn</span><span style="color: #000000; ">[</span><span style="color: #008000; ">2</span><span style="color: #000000; ">] </span><span style="color: #000000; font-weight: bold; ">@labels</span><span style="color: #000000; ">(</span><span style="color: #000000; ">SctpCommand</span><span style="color: #000000; ">/</span><span style="color: #000000; ">up</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">sctpOut</span><span style="color: #000000; ">[</span><span style="color: #008000; ">2</span><span style="color: #000000; ">] </span><span style="color: #000000; font-weight: bold; ">@labels</span><span style="color: #000000; ">(</span><span style="color: #000000; ">SctpCommand</span><span style="color: #000000; ">/</span><span style="color: #000000; ">down</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@labels</span><span style="color: #000000; ">(</span><span style="color: #000000; ">X2Msg</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@labels</span><span style="color: #000000; ">(</span><span style="color: #000000; ">X2Msg</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; ">client</span><span style="color: #000000; ">: </span><span style="color: #000000; ">X2AppClient</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/app;p=92,76&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #000000; ">server</span><span style="color: #000000; ">: </span><span style="color: #000000; ">X2AppServer</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/app;p=163,76&quot;</span><span style="color: #000000; ">);
+        }
+
+    </span><span style="color: #800000; font-weight: bold; ">connections</span><span style="color: #000000; ">:
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# client connections
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">sctpIn</span><span style="color: #000000; ">[</span><span style="color: #008000; ">0</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">client</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">sctpOut</span><span style="color: #000000; ">[</span><span style="color: #008000; ">0</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">client</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketOut</span><span style="color: #000000; ">;
+
+		</span><span style="color: #cccccc; font-style: italic; ">//# server connections
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">sctpIn</span><span style="color: #000000; ">[</span><span style="color: #008000; ">1</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">server</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">sctpOut</span><span style="color: #000000; ">[</span><span style="color: #008000; ">1</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">server</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketOut</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# X2 manager connections
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">server</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">client</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; ">;
+}
+
+</span></pre>
+File: <a href="src-x2-LteX2App.ned.html">src/x2/LteX2App.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

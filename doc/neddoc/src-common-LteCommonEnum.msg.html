@@ -1,0 +1,551 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteCommonEnum.msg</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteCommonEnum.msg</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <h2 class="comptitle">Msg File src/common/LteCommonEnum.msg</h2>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a href="Direction.html">Direction</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Link Directions</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="LteMod.html">LteMod</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Modulations</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="FeedbackType.html">FeedbackType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Feedback reporting type</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="FbPeriodicity.html">FbPeriodicity</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Feedback periodicity</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="RbAllocationType.html">RbAllocationType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Resource allocation type</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="GateDirection.html">GateDirection</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Gate <a href="Direction.html">Direction</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="LteTrafficClass.html">LteTrafficClass</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Lte Traffic Classes</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="GrantType.html">GrantType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Scheduler grant type</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="LteRlcType.html">LteRlcType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Lte RLC Types</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="UlTransmissionMapTTI.html">UlTransmissionMapTTI</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Index for UL transmission map</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="LteD2DMode.html">LteD2DMode</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>D2D Modes
+IM = Infastructure Mode
+DM = Direct (D2D) Mode</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="ApplicationType.html">ApplicationType</a></td>
+      <td><i>enum</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a href="SchedDiscipline.html">SchedDiscipline</a></td>
+      <td><i>enum</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a href="PilotComputationModes.html">PilotComputationModes</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>specifies how the final CQI will be computed from the multiband ones</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="TxMode.html">TxMode</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Transmission Modes</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="TxDirectionType.html">TxDirectionType</a></td>
+      <td><i>enum</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a href="FeedbackGeneratorType.html">FeedbackGeneratorType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Lte feedback type</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="Plane.html">Plane</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>OFDMA layers (see FIXME lteAllocationModuble.h for "layers" meaning)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="DeploymentScenario.html">DeploymentScenario</a></td>
+      <td><i>enum</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a href="Remote.html">Remote</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>DAS Support      
+OFDMA Remotes (see FIXME LteAllocationModule.h for "antenna" meaning)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="LtePhyFrameType.html">LtePhyFrameType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Lte PHY Frame Types</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="RanNodeType.html">RanNodeType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>RAN Node Types</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="CoreNodeType.html">CoreNodeType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Core Network Types</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="BsrType.html">BsrType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>Types of BSR  * TODO add LONG/TRUNCATED BSR</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="HarqAcknowledgment.html">HarqAcknowledgment</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>H-ARQ feedback (ACK, NACK)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="TxHarqPduStatus.html">TxHarqPduStatus</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>TX H-ARQ pdu status</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="RxHarqPduStatus.html">RxHarqPduStatus</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>RX H-ARQ pdu status</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="EnbType.html">EnbType</a></td>
+      <td><i>enum</i></td>
+      <td>
+<p>********************* * Incell Interference Support *********************</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+//                  Simu5G
+//
+// Authors: Giovanni Nardini, Giovanni Stea, Antonio Virdis (University of Pisa)
+//
+// This file is part of a software released under the license included in file
+// &quot;license.pdf&quot;. Please read LICENSE and README files before using it.
+// The above files and the present reference are part of the software itself,
+// and cannot be removed from it.
+//
+</span><span style="color: #000000; ">
+</span><span style="color: #808080; font-style: italic; ">/// Link Directions
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">Direction</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">DL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #000000; ">D2D</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #000000; ">D2D_MULTI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UNKNOWN_DIRECTION</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Modulations
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMod</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">_QPSK</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">_16QAM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #000000; ">_64QAM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #000000; ">_256QAM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Feedback reporting type
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">FeedbackType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">ALLBANDS</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">PREFERRED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #000000; ">WIDEBAND</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Feedback periodicity
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">FbPeriodicity</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">PERIODIC</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">APERIODIC</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Resource allocation type
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">RbAllocationType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">TYPE2_DISTRIBUTED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">TYPE2_LOCALIZED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Gate Direction
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">GateDirection</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">IN_GATE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">OUT_GATE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Lte Traffic Classes
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteTrafficClass</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">CONVERSATIONAL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">STREAMING</span><span style="color: #000000; "> =</span><span style="color: #008000; ">1</span><span style="color: #000000; ">;  </span><span style="color: #000000; ">INTERACTIVE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #000000; ">BACKGROUND</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UNKNOWN_TRAFFIC_TYPE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Scheduler grant type
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">GrantType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">FITALL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">FIXED_</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #000000; ">URGENT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UNKNOWN_GRANT_TYPE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">// Note: FIXED would clash with &lt;windows.h&gt; 
+</span><span style="color: #000000; ">};
+
+</span><span style="color: #808080; font-style: italic; ">/// Lte RLC Types
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteRlcType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">TM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #000000; ">AM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #000000; ">UNKNOWN_RLC_TYPE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// Index for UL transmission map
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">UlTransmissionMapTTI</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">PREV_TTI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">CURR_TTI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// D2D Modes
+// IM = Infastructure Mode
+// DM = Direct (D2D) Mode
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteD2DMode</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">IM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">DM</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">///
+//      Applications  
+// 
+</span><span style="color: #000000; ">
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">ApplicationType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">VOIP</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">VOD</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">WEB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">CBR</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">FTP</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">GAMING</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">FULLBUFFER</span><span style="color: #000000; "> = </span><span style="color: #008000; ">6</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOWN_APP</span><span style="color: #000000; "> = </span><span style="color: #008000; ">7</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">//
+//  Scheduling discipline
+// 
+</span><span style="color: #000000; ">
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">SchedDiscipline</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">DRR</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">PF</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MAXCI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MAXCI_MB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MAXCI_OPT_MB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MAXCI_COMP</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">ALLOCATOR_BESTFIT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">6</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOWN_DISCIPLINE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">7</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">// specifies how the final CQI will be computed from the multiband ones
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">PilotComputationModes</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">MIN_CQI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MAX_CQI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">AVG_CQI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MEDIAN_CQI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">ROBUST_CQI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">///   Transmission Modes  
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">TxMode</span><span style="color: #000000; ">
+{
+    </span><span style="color: #808080; font-style: italic; ">// Note: If you add more tx modes, update DL_NUM_TXMODE and UL_NUM_TXMODE
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">SINGLE_ANTENNA_PORT0</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">SINGLE_ANTENNA_PORT5</span><span style="color: #000000; "> =</span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">TRANSMIT_DIVERSITY</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">OL_SPATIAL_MULTIPLEXING</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">CL_SPATIAL_MULTIPLEXING</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MULTI_USER</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOWN_TX_MODE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">6</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">TxDirectionType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">ANISOTROPIC</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">OMNI</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">// Lte feedback type
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">FeedbackGeneratorType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">IDEAL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">REAL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">DAS_AWARE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOW_FB_GEN_TYPE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// OFDMA layers (see FIXME lteAllocationModuble.h for &quot;layers&quot; meaning)
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">Plane</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">MAIN_PLANE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">MU_MIMO_PLANE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">DeploymentScenario</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">INDOOR_HOTSPOT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">URBAN_MICROCELL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">URBAN_MACROCELL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RURAL_MACROCELL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">SUBURBAN_MACROCELL</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOW_SCENARIO</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">//        DAS Support      
+/// OFDMA Remotes (see FIXME LteAllocationModule.h for &quot;antenna&quot; meaning)
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">Remote</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">MACRO</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU1</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU2</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU3</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU4</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU5</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RU6</span><span style="color: #000000; "> = </span><span style="color: #008000; ">6</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOWN_RU</span><span style="color: #000000; "> = </span><span style="color: #008000; ">7</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">// Lte PHY Frame Types 
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePhyFrameType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">DATAPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">BROADCASTPKT</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">FEEDBACKPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">HANDOVERPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">HARQPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">GRANTPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">RACPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">6</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">D2DMODESWITCHPKT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">7</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UNKNOWN_TYPE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">8</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">//  RAN Node Types  
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">RanNodeType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">INTERNET</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">/// Internet side of the Lte network
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">ENODEB</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">/// eNodeB
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">GNODEB</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">/// gNodeB
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">UE</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">/// UE
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">UNKNOWN_NODE_TYPE</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;</span><span style="color: #808080; font-style: italic; ">/// unknown
+</span><span style="color: #000000; ">};
+
+</span><span style="color: #808080; font-style: italic; ">//  Core Network Types  
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">CoreNodeType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">ENB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;          </span><span style="color: #808080; font-style: italic; ">// LTE
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">PGW</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">SGW</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">GNB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;          </span><span style="color: #808080; font-style: italic; ">// 5G
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">UPF</span><span style="color: #000000; "> = </span><span style="color: #008000; ">4</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">UPF_MEC</span><span style="color: #000000; "> = </span><span style="color: #008000; ">5</span><span style="color: #000000; ">;      </span><span style="color: #808080; font-style: italic; ">// MEC
+</span><span style="color: #000000; ">};
+
+
+</span><span style="color: #808080; font-style: italic; ">// Types of BSR  * TODO add LONG/TRUNCATED BSR  
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">BsrType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">SHORT_BSR</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">D2D_SHORT_BSR</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #000000; ">D2D_MULTI_SHORT_BSR</span><span style="color: #000000; ">  = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">/// H-ARQ feedback (ACK, NACK)
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">HarqAcknowledgment</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; ">HARQNACK</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">; </span><span style="color: #000000; ">HARQACK</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// TX H-ARQ pdu status
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">TxHarqPduStatus</span><span style="color: #000000; ">
+{
+    </span><span style="color: #808080; font-style: italic; ">/// pdu is ready for retransmission (nack received)
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">TXHARQ_PDU_BUFFERED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// pdu is waiting for feedback
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">TXHARQ_PDU_WAITING</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// no pdu inside this process (empty process)
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">TXHARQ_PDU_EMPTY</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// pdu selected for transmission
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">TXHARQ_PDU_SELECTED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+};
+
+</span><span style="color: #808080; font-style: italic; ">/// RX H-ARQ pdu status
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">RxHarqPduStatus</span><span style="color: #000000; ">
+{
+    </span><span style="color: #808080; font-style: italic; ">/// no pdu, process is empty
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">RXHARQ_PDU_EMPTY</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// pdu is in evaluating state
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">RXHARQ_PDU_EVALUATING</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// pdu has been evaluated and it is correct
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">RXHARQ_PDU_CORRECT</span><span style="color: #000000; "> = </span><span style="color: #008000; ">2</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">/// pdu has been evaluated and it is not correct
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">RXHARQ_PDU_CORRUPTED</span><span style="color: #000000; "> = </span><span style="color: #008000; ">3</span><span style="color: #000000; ">;
+};
+
+
+</span><span style="color: #808080; font-style: italic; ">//  ********************* * Incell Interference Support *********************
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">EnbType</span><span style="color: #000000; ">
+{
+    </span><span style="color: #808080; font-style: italic; ">// macro eNb
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">MACRO_ENB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;
+    </span><span style="color: #808080; font-style: italic; ">// micro eNb
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">MICRO_ENB</span><span style="color: #000000; "> = </span><span style="color: #008000; ">1</span><span style="color: #000000; ">;
+};
+
+
+
+</span></pre>
+
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteX2Manager</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteX2Manager</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_x2">simu5g.x2</a></p>
+<h2 class="comptitle" style="float: left;">LteX2Manager</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_lte_x2_manager.html">C++ definition</a></p>
+
+<p><a title="simu5g.x2.LteX2Manager" href="simu5g.x2.LteX2Manager.html">LteX2Manager</a></p>
+<p>The task of this module is to allow communications between eNodeBs via the X2 interface.
+It acts as a bridge between the X2 user modules and the X2Apps that are responsible
+for communication with the X2Apps on the peering eNodeBs.
+If you want to implement a new module that needs to exploit the X2 interface, you must
+connect the module to the dataPort gate of the <a title="simu5g.x2.LteX2Manager" href="simu5g.x2.LteX2Manager.html">LteX2Manager</a>.</p>
+<img src="simu5g.x2.LteX2Manager-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.x2.LteX2Manager.html" title="LteX2Manager" alt="LteX2Manager" coords="0,34,142,74">
+</map>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicEnb" href="simu5g.stack.LteNicEnb.html">LteNicEnb</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/cogwheel</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>dataPort [ ]</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>connection to X2 user modules</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>x2 [ ]</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>connections to X2App modules</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>x2Gtp</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>connections to <a title="simu5g.corenetwork.gtp.GtpUserX2" href="simu5g.corenetwork.gtp.GtpUserX2.html">GtpUserX2</a> module</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// LteX2Manager
+//
+// The task of this module is to allow communications between eNodeBs via the X2 interface.
+// It acts as a bridge between the X2 user modules and the X2Apps that are responsible
+// for communication with the X2Apps on the peering eNodeBs.
+// If you want to implement a new module that needs to exploit the X2 interface, you must
+// connect the module to the dataPort gate of the LteX2Manager.
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteX2Manager</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/cogwheel&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">[]; </span><span style="color: #808080; font-style: italic; ">// connection to X2 user modules
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">[] </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;       </span><span style="color: #808080; font-style: italic; ">// connections to X2App modules
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Gtp</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;      </span><span style="color: #808080; font-style: italic; ">// connections to GtpUserX2 module
+</span><span style="color: #000000; ">}
+</span></pre>
+File: <a href="src-x2-LteX2Manager.ned.html">src/x2/LteX2Manager.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

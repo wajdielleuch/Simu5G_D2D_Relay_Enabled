@@ -1,0 +1,197 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>MultihopD2DPacket</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">MultihopD2DPacket</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Namespace <code>default</code></p>
+<h2 class="comptitle" style="float: left;">MultihopD2DPacket</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #dedede;">
+    <span class="mdl-chip__text">class</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_multihop_d2_d_packet.html">C++ definition</a></p>
+
+<p><a href="MultihopD2DPacket.html">MultihopD2DPacket</a></p>
+<p>Extend this packet for creating your own multihop message</p>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="MultihopD2DPacket-usage.svg"></object>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="MultihopD2DPacket-inheritance.svg"></object>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet::FieldsChunk" href="../../../inet4.4/doc/neddoc/inet-FieldsChunk.html">FieldsChunk</a></td>
+      <td><i>class</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+</table>
+<h3 class="subtitle">Fields</h3>
+<table class="fieldstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>srcId</td>
+      <td>unsigned int</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>msgid</td>
+      <td>uint32_t</td>
+      <td>
+<p>unique id of the message  &lt; sender id  | local msg id &gt;</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>srcCoord</td>
+      <td><a title="inet::Coord" href="../../../inet4.4/doc/neddoc/inet-Coord.html">Coord</a></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>maxRadius</td>
+      <td>double</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>ttl</td>
+      <td>int</td>
+      <td>
+<p>time-to-live (to avoid flooding)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>hops</td>
+      <td>unsigned int</td>
+      <td>
+<p>number of hops</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>lastHopSenderId</td>
+      <td>unsigned int</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>payloadTimestamp</td>
+      <td>simtime_t</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>payloadSize</td>
+      <td>unsigned int</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>chunkLength</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// MultihopD2DPacket
+//
+// Extend this packet for creating your own multihop message
+//
+</span><span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">MultihopD2DPacket</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">::</span><span style="color: #000000; ">FieldsChunk</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">srcId</span><span style="color: #000000; ">;
+    </span><span style="color: #000080; font-weight: bold; ">uint32_t</span><span style="color: #000000; "> </span><span style="color: #000000; ">msgid</span><span style="color: #000000; ">;          </span><span style="color: #808080; font-style: italic; ">// unique id of the message  &lt; sender id  | local msg id &gt;
+</span><span style="color: #000000; ">
+    </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">::</span><span style="color: #000000; ">Coord</span><span style="color: #000000; "> </span><span style="color: #000000; ">srcCoord</span><span style="color: #000000; ">;
+    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">maxRadius</span><span style="color: #000000; ">;
+
+    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">ttl</span><span style="color: #000000; ">;                 </span><span style="color: #808080; font-style: italic; ">// time-to-live (to avoid flooding)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">hops</span><span style="color: #000000; ">;       </span><span style="color: #808080; font-style: italic; ">// number of hops
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">lastHopSenderId</span><span style="color: #000000; ">;
+
+    </span><span style="color: #000080; font-weight: bold; ">simtime_t</span><span style="color: #000000; "> </span><span style="color: #000000; ">payloadTimestamp</span><span style="color: #000000; ">;
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">payloadSize</span><span style="color: #000000; ">;
+
+    </span><span style="color: #000000; ">chunkLength</span><span style="color: #000000; "> = </span><span style="color: #000000; ">D2D_MULTIHOP_HEADER_LENGTH</span><span style="color: #000000; ">;
+}
+</span></pre>
+File: <a href="src-apps-d2dMultihop-MultihopD2DPacket.msg.html">src/apps/d2dMultihop/MultihopD2DPacket.msg</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

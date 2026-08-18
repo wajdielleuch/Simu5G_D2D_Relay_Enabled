@@ -1,0 +1,251 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>FlowControlInfo</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">FlowControlInfo</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Namespace <code>default</code></p>
+<h2 class="comptitle" style="float: left;">FlowControlInfo</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #dedede;">
+    <span class="mdl-chip__text">class</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_flow_control_info.html">C++ definition</a></p>
+
+<p>@class <a href="FlowControlInfo.html">FlowControlInfo</a>
+@brief contains information flowing from LteIp to Mac</p>
+<p>It contains the following information:</p>
+  <ul><li>IP Control Informations: the four tuple, a sequence number and
+  the header size (IP + Transport) to be used by pdcp ROHC.</li>
+  <li>Traffic Control Informations: Application, <a href="Direction.html">Direction</a>, Traffic</li>
+  <li>RLC Control Informations: the traffic type (TM, UM, AM)</li>
+  <li>Connection information: Logical CID</li></ul>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="FlowControlInfo-inheritance.svg"></object>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a href="LteControlInfo.html">LteControlInfo</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>@class <a href="LteControlInfo.html">LteControlInfo</a>
+@brief Base class for <a href="FlowControlInfo.html">FlowControlInfo</a> and <a href="UserControlInfo.html">UserControlInfo</a></p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Fields</h3>
+<table class="fieldstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>srcAddr</td>
+      <td>uint32</td>
+      <td>
+<p>source IP</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>dstAddr</td>
+      <td>uint32</td>
+      <td>
+<p>destination IP</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>typeOfService</td>
+      <td>uint16</td>
+      <td>
+<p>IP Type Of Service</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>sequenceNumber</td>
+      <td>unsigned int</td>
+      <td>
+<p>packet sequence number</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>headerSize</td>
+      <td>int</td>
+      <td>
+<p>IP + Transport header size (used by pdcp ROHC)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>useNR</td>
+      <td>bool</td>
+      <td>
+<p>flag for sending this packet using NR</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>sourceId</td>
+      <td>uint16</td>
+      <td>
+<p>Source MacNodeId</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>destId</td>
+      <td>uint16</td>
+      <td>
+<p>Destination MacNodeId</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>direction</td>
+      <td>unsigned short</td>
+      <td>
+<p>Traffic <a href="Direction.html">Direction</a> (UL, DL, D2D)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>d2dTxPeerId</td>
+      <td>uint16</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>d2dRxPeerId</td>
+      <td>uint16</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>application</td>
+      <td>unsigned short</td>
+      <td>
+<p>Application Type</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>traffic</td>
+      <td>unsigned short</td>
+      <td>
+<p>Lte Traffic Type</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>rlcType</td>
+      <td>unsigned short</td>
+      <td>
+<p>RLC Traffic Type</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>lcid</td>
+      <td>uint16</td>
+      <td>
+<p>Logical Connection Identifier</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>multicastGroupId</td>
+      <td>int32</td>
+      <td>
+<p>Identifier for a multicast group (it is in range [0:[2^28)-1] ) 
+For unicast communications, this field is -1</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// @class FlowControlInfo
+// @brief contains information flowing from LteIp to Mac
+//
+// It contains the following information:
+// - IP Control Informations: the four tuple, a sequence number and
+//   the header size (IP + Transport) to be used by pdcp ROHC.
+// - Traffic Control Informations: Application, Direction, Traffic
+// - RLC Control Informations: the traffic type (TM, UM, AM)
+// - Connection information: Logical CID
+//
+</span><span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">FlowControlInfo</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteControlInfo</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000080; font-weight: bold; ">uint32</span><span style="color: #000000; "> </span><span style="color: #000000; ">srcAddr</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// source IP
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint32</span><span style="color: #000000; "> </span><span style="color: #000000; ">dstAddr</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// destination IP
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">typeOfService</span><span style="color: #000000; ">;								  </span><span style="color: #808080; font-style: italic; ">// IP Type Of Service
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">sequenceNumber</span><span style="color: #000000; ">;                          </span><span style="color: #808080; font-style: italic; ">// packet sequence number
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">headerSize</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// IP + Transport header size (used by pdcp ROHC)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">useNR</span><span style="color: #000000; "> = </span><span style="color: #008000; ">false</span><span style="color: #000000; ">;									  </span><span style="color: #808080; font-style: italic; ">// flag for sending this packet using NR
+</span><span style="color: #000000; ">}
+
+</span></pre>
+File: <a href="src-common-LteControlInfo.msg.html">src/common/LteControlInfo.msg</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

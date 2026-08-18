@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['cbor_0',['cbor',['../namespacenlohmann_1_1detail.html#aa554fc6a11519e4f347deb25a9f0db40aaf9de350d652f0c9055ddab514bd23ea',1,'nlohmann::detail']]],
+  ['cbr_1',['CBR',['../_lte_common_enum__m_8h.html#aeecf5888f18e859ec6023d64ec50934dadb1ecf549b5c6f145b2aff320909c70e',1,'LteCommonEnum_m.h']]],
+  ['cg_5fdistance_2',['CG_DISTANCE',['../_conflict_graph_8h.html#af4ba45eacf50c995de6fe84fa7848d19a80501fc4afdebb24633aa406d3cbdce0',1,'ConflictGraph.h']]],
+  ['cg_5funknown_3',['CG_UNKNOWN',['../_conflict_graph_8h.html#af4ba45eacf50c995de6fe84fa7848d19ac5a7e7173c9e4220428e4fd0cd0a98a8',1,'ConflictGraph.h']]],
+  ['cl_5fspatial_5fmultiplexing_4',['CL_SPATIAL_MULTIPLEXING',['../_lte_common_enum__m_8h.html#ae97e3c7d688a8b385efbc8e0b03ad85ca447fe5af1cb7f87a22c0486aba3fd8ab',1,'LteCommonEnum_m.h']]],
+  ['code_5frate_5f1_5f2_5',['CODE_RATE_1_2',['../_modulation_type_8h.html#a16a767b6c8ea46b9f746391fbf28b057ac85e243454228299bfe9f35410b4e450',1,'ModulationType.h']]],
+  ['code_5frate_5f2_5f3_6',['CODE_RATE_2_3',['../_modulation_type_8h.html#a16a767b6c8ea46b9f746391fbf28b057a34b654276a8e7d302c350d9488c39c13',1,'ModulationType.h']]],
+  ['code_5frate_5f3_5f4_7',['CODE_RATE_3_4',['../_modulation_type_8h.html#a16a767b6c8ea46b9f746391fbf28b057ab74017821fa51c0df07d26950372c6e9',1,'ModulationType.h']]],
+  ['code_5frate_5f5_5f6_8',['CODE_RATE_5_6',['../_modulation_type_8h.html#a16a767b6c8ea46b9f746391fbf28b057adf7321b50bdff252430043da06ead2c6',1,'ModulationType.h']]],
+  ['code_5frate_5fundefined_9',['CODE_RATE_UNDEFINED',['../_modulation_type_8h.html#a16a767b6c8ea46b9f746391fbf28b057a5c283ec46177a75b0bd1f1a90cc49ad0',1,'ModulationType.h']]],
+  ['comp_5fclient_10',['COMP_CLIENT',['../_lte_comp_manager_base_8h.html#a7c593a55dcecf93f1bf00124236a6777a794dbb4c8aebb166d8e442ce1fd2b68c',1,'LteCompManagerBase.h']]],
+  ['comp_5fclient_5fcoordinator_11',['COMP_CLIENT_COORDINATOR',['../_lte_comp_manager_base_8h.html#a7c593a55dcecf93f1bf00124236a6777ab935a1bafffe3fe3825fad280ad9767c',1,'LteCompManagerBase.h']]],
+  ['comp_5fcoordinator_12',['COMP_COORDINATOR',['../_lte_comp_manager_base_8h.html#a7c593a55dcecf93f1bf00124236a6777ae3a1c63913024a99d4a1df25d520b74f',1,'LteCompManagerBase.h']]],
+  ['comp_5fprop_5freply_5fie_13',['COMP_PROP_REPLY_IE',['../_x2_information_element_8h.html#a12e84eaf4754ae95f8554f913041c45fa3d106473adec1993581c9999c6864d5a',1,'X2InformationElement.h']]],
+  ['comp_5fprop_5frequest_5fie_14',['COMP_PROP_REQUEST_IE',['../_x2_information_element_8h.html#a12e84eaf4754ae95f8554f913041c45fa7a224957e77a7799bfc6242dcfe702fa',1,'X2InformationElement.h']]],
+  ['comp_5freply_5fie_15',['COMP_REPLY_IE',['../_x2_information_element_8h.html#a12e84eaf4754ae95f8554f913041c45fa4c2595167fe76b79749aac954736d849',1,'X2InformationElement.h']]],
+  ['comp_5frequest_5fie_16',['COMP_REQUEST_IE',['../_x2_information_element_8h.html#a12e84eaf4754ae95f8554f913041c45fa20f11fe6e4be5d657519c47f244f84c5',1,'X2InformationElement.h']]],
+  ['complete_5fdata_17',['COMPLETE_DATA',['../namespace_http.html#a9fa7c51dcff4d97d33843457194650b7ab3ef3586845bc9753b26b00d72d713e0',1,'Http']]],
+  ['complete_5fno_5fdata_18',['COMPLETE_NO_DATA',['../namespace_http.html#a9fa7c51dcff4d97d33843457194650b7af29783140ee15f272cc3c10d26ef177a',1,'Http']]],
+  ['contiguous_5falloc_19',['CONTIGUOUS_ALLOC',['../_ext_cell_8h.html#a29fdce6b8f9a0549705df3924f62d5cfa845c46b2c5a3ee462fbaeb1432d163fa',1,'ExtCell.h']]],
+  ['conversational_20',['CONVERSATIONAL',['../_lte_common_enum__m_8h.html#a6900479dad242c9ce5f854a48a3fc8b3a96f695ea2e01ddf62f8dc0bb82d15ba6',1,'LteCommonEnum_m.h']]],
+  ['creating_21',['CREATING',['../_device_app_8h.html#a5d74787dedbc4e11c1ab15bf487e61f8a62c697e392c6a67ff8f8f234e9f6093e',1,'DeviceApp.h']]],
+  ['curr_5ftti_22',['CURR_TTI',['../_lte_common_enum__m_8h.html#a81840f5505e587df36d1c289e89a89b5abce9e3ad4be6b4a2ec8d4252683a43ba',1,'LteCommonEnum_m.h']]]
+];

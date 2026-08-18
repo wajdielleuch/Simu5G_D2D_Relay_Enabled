@@ -1,0 +1,229 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>ICellularNic</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">ICellularNic</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack">simu5g.stack</a></p>
+<h2 class="comptitle" style="float: left;">ICellularNic</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00e5ff40;">
+    <span class="mdl-chip__text">module interface</span>
+</span><div style="clear: both;"/>
+
+<p>Interface for the 3GPP Stack.</p>
+<img src="simu5g.stack.ICellularNic-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.stack.ICellularNic.html" title="ICellularNic" alt="ICellularNic" coords="0,34,194,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.ICellularNic-inheritance.svg"></object>
+<h3 class="subtitle">Implemented by</h3>
+<table class="implementorstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicBase" href="simu5g.stack.LteNicBase.html">LteNicBase</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Base module for the LTE Stack.</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicEnb" href="simu5g.stack.LteNicEnb.html">LteNicEnb</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicEnbD2D" href="simu5g.stack.LteNicEnbD2D.html">LteNicEnbD2D</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack with support for D2D-capable UEs</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicUe" href="simu5g.stack.LteNicUe.html">LteNicUe</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>User Equipment of LTE stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicUeD2D" href="simu5g.stack.LteNicUeD2D.html">LteNicUeD2D</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>D2D-capable User Equipment of LTE stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.NRNicEnb" href="simu5g.stack.NRNicEnb.html">NRNicEnb</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>e/<a title="simu5g.nodes.NR.gNodeB" href="simu5g.nodes.NR.gNodeB.html">gNodeB</a> with NR stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.NRNicUe" href="simu5g.stack.NRNicUe.html">NRNicUe</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>UE with LTE+NR stack</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> Module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.Ue" href="simu5g.nodes.Ue.html">Ue</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>User Equipment Module</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.contract.IWirelessInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.contract.IWirelessInterface.html">IWirelessInterface</a></td>
+      <td><i>module&nbsp;interface</i></td>
+      <td>
+<p>This module interface is implemented by wireless network interfaces.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>nodeType</td>
+      <td>string</td>
+      <td></td>
+      <td>
+<p>bool d2dCapable;            // inherit the value from the parent module</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/ifcard</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// Interface for the 3GPP Stack.
+//
+</span><span style="color: #800000; font-weight: bold; ">moduleinterface</span><span style="color: #000000; "> </span><span style="color: #000000; ">ICellularNic</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">IWirelessInterface</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/ifcard&quot;</span><span style="color: #000000; ">);
+    </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">nodeType</span><span style="color: #000000; ">;
+        </span><span style="color: #808080; font-style: italic; ">//bool d2dCapable;            // inherit the value from the parent module
+</span><span style="color: #000000; ">    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">EUTRAN_RRC_Sap</span><span style="color: #000000; ">;   </span><span style="color: #808080; font-style: italic; ">// Control of RRC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">[] </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;     </span><span style="color: #808080; font-style: italic; ">// optional x2 manager
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrRadioIn</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;        </span><span style="color: #808080; font-style: italic; ">// for NR support
+</span><span style="color: #000000; ">}
+
+</span></pre>
+File: <a href="src-stack-ICellularNic.ned.html">src/stack/ICellularNic.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

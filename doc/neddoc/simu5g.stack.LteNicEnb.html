@@ -1,0 +1,618 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteNicEnb</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteNicEnb</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack">simu5g.stack</a></p>
+<h2 class="comptitle" style="float: left;">LteNicEnb</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00ff0040;">
+    <span class="mdl-chip__text">compound module</span>
+</span><div style="clear: both;"/>
+
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack</p>
+<img src="simu5g.stack.LteNicEnb-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html" title="PcapRecorder" alt="PcapRecorder" coords="-13,128,218,176">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.clock.contract.IClock.html" title="IClock" alt="IClock" coords="84,228,120,276">
+<area shape="rect" href="simu5g.stack.ip2nic.INetworkLayer2CellularNic.html" title="INetworkLayer2CellularNic" alt="INetworkLayer2CellularNic" coords="343,87,388,151">
+<area shape="rect" href="simu5g.stack.pdcp_rrc.LtePdcpRrc.html" title="LtePdcpRrc" alt="LtePdcpRrc" coords="336,161,393,225">
+<area shape="rect" href="simu5g.stack.rlc.LteRlc.html" title="LteRlc" alt="LteRlc" coords="344,246,388,310">
+<area shape="rect" href="simu5g.stack.mac.LteMac.html" title="LteMac" alt="LteMac" coords="345,334,389,398">
+<area shape="rect" href="simu5g.stack.phy.LtePhy.html" title="LtePhy" alt="LtePhy" coords="345,409,389,473">
+<area shape="rect" href="simu5g.stack.phy.ChannelModel.LteChannelModelInterface.html" title="LteChannelModelInterface" alt="LteChannelModelInterface" coords="10,409,195,473">
+<area shape="rect" href="simu5g.stack.packetFlowManager.PacketFlowManager.html" title="PacketFlowManager" alt="PacketFlowManager" coords="3,319,139,383">
+<area shape="rect" href="simu5g.x2.LteX2Manager.html" title="LteX2Manager" alt="LteX2Manager" coords="587,246,663,310">
+<area shape="rect" href="simu5g.stack.compManager.LteCompManager.html" title="LteCompManager" alt="LteCompManager" coords="446,334,545,398">
+<area shape="rect" href="simu5g.stack.handoverManager.LteHandoverManager.html" title="LteHandoverManager" alt="LteHandoverManager" coords="434,246,557,310">
+<area shape="rect" href="simu5g.stack.dualConnectivityManager.DualConnectivityManager.html" title="DualConnectivityManager" alt="DualConnectivityManager" coords="410,161,581,225">
+<area shape="rect" href="simu5g.stack.backgroundTrafficGenerator.BackgroundTrafficGenerator.html" title="BackgroundTrafficGenerator" alt="BackgroundTrafficGenerator" coords="-6,327,210,391">
+</map>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.LteNicEnb-usage.svg"></object>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.LteNicEnb-inheritance.svg"></object>
+<h3 class="subtitle">Known subclasses</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicEnbD2D" href="simu5g.stack.LteNicEnbD2D.html">LteNicEnbD2D</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack with support for D2D-capable UEs</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicBase" href="simu5g.stack.LteNicBase.html">LteNicBase</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Base module for the LTE Stack.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>displayStringTextFormat</td>
+      <td>string</td>
+      <td>"%a (%i)\n%m"</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>recordPcap</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>numPcapRecorders</td>
+      <td>int</td>
+      <td>recordPcap ? 1 : 0</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>isWireless</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>routingTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>LtePdcpRrcType</td>
+      <td>string</td>
+      <td>"LtePdcpRrcEnb"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcUe" href="simu5g.stack.pdcp_rrc.LtePdcpRrcUe.html">LtePdcpRrcUe</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcEnb" href="simu5g.stack.pdcp_rrc.LtePdcpRrcEnb.html">LtePdcpRrcEnb</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcUeD2D" href="simu5g.stack.pdcp_rrc.LtePdcpRrcUeD2D.html">LtePdcpRrcUeD2D</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcEnbD2D" href="simu5g.stack.pdcp_rrc.LtePdcpRrcEnbD2D.html">LtePdcpRrcEnbD2D</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LteMacType</td>
+      <td>string</td>
+      <td>"LteMacEnb"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.mac.LteMacUe" href="simu5g.stack.mac.LteMacUe.html">LteMacUe</a>", "LteMacEnb(<a title="LteMacEnb" href="LteMacEnb.html">1</a>,<a title="simu5g.stack.mac.LteMacEnb" href="simu5g.stack.mac.LteMacEnb.html">2</a>)", "<a title="simu5g.stack.mac.LteMacUeD2D" href="simu5g.stack.mac.LteMacUeD2D.html">LteMacUeD2D</a>", "<a title="simu5g.stack.mac.LteMacEnbD2D" href="simu5g.stack.mac.LteMacEnbD2D.html">LteMacEnbD2D</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>PacketFlowManagerType</td>
+      <td>string</td>
+      <td>"PacketFlowManagerEnb"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.packetFlowManager.PacketFlowManagerUe" href="simu5g.stack.packetFlowManager.PacketFlowManagerUe.html">PacketFlowManagerUe</a>", "<a title="simu5g.stack.packetFlowManager.PacketFlowManagerUe" href="simu5g.stack.packetFlowManager.PacketFlowManagerUe.html">PacketFlowManagerUe</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>hasRNISupport</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LtePhyType</td>
+      <td>string</td>
+      <td>"LtePhyEnb"</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>nodeType</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>processingDelayIn</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>additional processing delay for incoming ip packets</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>processingDelayOut</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>additional processing delay for outgoing ip packets</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LteChannelModelType</td>
+      <td>string</td>
+      <td>"LteRealisticChannelModel"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>d2dCapable</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>inherit the value from the parent module</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>dualConnectivityEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>numCarriers</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>address</td>
+      <td>string</td>
+      <td>"auto"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>compEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>LteCompManagerType</td>
+      <td>string</td>
+      <td>"LteCompManagerProportional"</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>networkInterface</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>lifecycleSupport</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>::inet::NetworkInterface</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/ifcard;bgb=704,443;bgl=3</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>EUTRAN_RRC_Sap</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>upperLayerIn</td>
+      <td>input</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>upperLayerOut</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>radioIn</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>to receive messages sent using sendDirect()</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>nrRadioIn</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>for NR support</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>x2 [ ]</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>optional x2 manager</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>packetDropped</td>
+      <td>inet::Packet</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>packetDropInterfaceDown</td>
+      <td>packet drops: interface down</td>
+      <td>packetDropReasonIsInterfaceDown(packetDropped)</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>packetDropNoCarrier</td>
+      <td>packet drops: no carrier</td>
+      <td>packetDropReasonIsNoCarrier(packetDropped)</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+</table>
+<h3 class="subtitle">Unassigned submodule parameters</h3>
+<table class="deepparamstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.verbose</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>whether to log packets on the module output</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.pcapFile</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>the PCAP file to be written</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.fileFormat</td>
+      <td>string</td>
+      <td>"pcapng"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.snaplen</td>
+      <td>int</td>
+      <td>65535</td>
+      <td>
+<p>maximum number of bytes to record per packet</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpBadFrames</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enable dump of frames with hasBitError</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.sendingSignalNames</td>
+      <td>string</td>
+      <td>"packetSentToLower"</td>
+      <td>
+<p>space-separated list of outbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.receivingSignalNames</td>
+      <td>string</td>
+      <td>"packetReceivedFromLower"</td>
+      <td>
+<p>space-separated list of inbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpProtocols</td>
+      <td>string</td>
+      <td>"ethernetmac ppp ieee80211mac"</td>
+      <td>
+<p>space-separated list of protocol names as defined in the Protocol class</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.packetFilter</td>
+      <td>object</td>
+      <td>"*"</td>
+      <td>
+<p>which packets are considered, matches all packets by default</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.helpers</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>usable PcapRecorder::IHelper helpers for accept packettype and store/convert packet as specified linktype
+currently available: "inet::AckingMacToEthernetPcapRecorderHelper"</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.alwaysFlush</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>flush the pcapFile after each write to ensure that all packets are captured in case of a crash</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"rec: %n pks"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.pdcp_rrc.LtePdcpRrc" href="simu5g.stack.pdcp_rrc.LtePdcpRrc.html">pdcpRrc</a>.headerCompressedSize</td>
+      <td>int</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.LteRlcTm" href="simu5g.stack.rlc.LteRlcTm.html">tm</a>.queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+<p>RLC SDU queue size (0: unlimited)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.queueSize</td>
+      <td>int</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.mapAllLcidsToSingleBearer</td>
+      <td>bool</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMac" href="simu5g.stack.mac.LteMac.html">mac</a>.interfaceName</td>
+      <td>string</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.packetFlowManager.PacketFlowManager" href="simu5g.stack.packetFlowManager.PacketFlowManager.html">packetFlowManager</a>.pfmType</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.handoverManager.LteHandoverManager" href="simu5g.stack.handoverManager.LteHandoverManager.html">handoverManager</a>.losslessHandover</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// eNodeB of LTE stack
+//
+</span><span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteNicEnb</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteNicBase</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; ">LtePdcpRrcType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LtePdcpRrcEnb&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">LteMacType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteMacEnb&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LtePhyEnb&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">PacketFlowManagerType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;PacketFlowManagerEnb&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);          </span><span style="color: #808080; font-style: italic; ">// DO NOT CHANGE
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">compEnabled</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteCompManagerType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteCompManagerProportional&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# X2 manager
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">: </span><span style="color: #000000; ">LteX2Manager</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=623,226,row&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Modules exploiting X2 interface
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">compManager</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">LteCompManagerType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteCompManager</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">compEnabled</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=493,314,row&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #000000; ">handoverManager</span><span style="color: #000000; ">: </span><span style="color: #000000; ">LteHandoverManager</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=493,226,row&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #000000; ">dualConnectivityManager</span><span style="color: #000000; ">: </span><span style="color: #000000; ">DualConnectivityManager</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">dualConnectivityEnabled</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=493,141,row&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #000000; ">bgTrafficGenerator</span><span style="color: #000000; ">[</span><span style="color: #000000; ">numCarriers</span><span style="color: #000000; ">]: </span><span style="color: #000000; ">BackgroundTrafficGenerator</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=100,307,row&quot;</span><span style="color: #000000; ">);
+        }
+
+    </span><span style="color: #800000; font-weight: bold; ">connections</span><span style="color: #000000; ">:
+        </span><span style="color: #cccccc; font-style: italic; ">//# connections between X2 Manager and its users
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">compManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">compEnabled</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">compManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">compEnabled</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">handoverManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">handoverManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">dualConnectivityManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">dualConnectivityEnabled</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">dualConnectivityManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dataPort</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">dualConnectivityEnabled</span><span style="color: #000000; ">;
+
+        </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> ( </span><span style="color: #800000; font-weight: bold; ">sizeof</span><span style="color: #000000; ">(</span><span style="color: #000000; ">x2</span><span style="color: #000000; ">) &gt; </span><span style="color: #008000; ">0</span><span style="color: #000000; "> ) {
+            </span><span style="color: #cccccc; font-style: italic; ">//# connections between X2 Manager and GTP (for handover)
+</span><span style="color: #000000; ">            </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">[</span><span style="color: #008000; ">0</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2Gtp</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">[</span><span style="color: #008000; ">0</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2Gtp</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">;
+        }
+        </span><span style="color: #cccccc; font-style: italic; ">//# connections between X2 Manager and the outer world
+</span><span style="color: #000000; ">        </span><span style="color: #800000; font-weight: bold; ">for</span><span style="color: #000000; "> </span><span style="color: #000000; ">i</span><span style="color: #000000; ">=</span><span style="color: #008000; ">1</span><span style="color: #000000; ">..</span><span style="color: #800000; font-weight: bold; ">sizeof</span><span style="color: #000000; ">(</span><span style="color: #000000; ">x2</span><span style="color: #000000; ">)-</span><span style="color: #008000; ">1</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">[</span><span style="color: #000000; ">i</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">i</span><span style="color: #000000; ">++;
+            </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">[</span><span style="color: #000000; ">i</span><span style="color: #000000; ">] </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2Manager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2</span><span style="color: #000000; ">$</span><span style="color: #000000; ">o</span><span style="color: #000000; ">++;
+        }
+}
+
+</span></pre>
+File: <a href="src-stack-LteNicEnb.ned.html">src/stack/LteNicEnb.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

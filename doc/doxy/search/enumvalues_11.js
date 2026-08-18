@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['racpkt_0',['RACPKT',['../_lte_common_enum__m_8h.html#a6d39f94070120b42af69eb9ae53248aeac8e688186c0cd056a2f7c0ca812361df',1,'LteCommonEnum_m.h']]],
+  ['random_5falloc_1',['RANDOM_ALLOC',['../_ext_cell_8h.html#a29fdce6b8f9a0549705df3924f62d5cfaa7e6a0359dbb9f45960a127c8151a4a6',1,'ExtCell.h']]],
+  ['rank_5findication_2',['RANK_INDICATION',['../class_lte_feedback.html#a42b244df74ee8ed3f128519660a9d372a8f245c9fa23f628915430298a3380c88',1,'LteFeedback']]],
+  ['rayleigh_3',['RAYLEIGH',['../class_background_cell_channel_model.html#a0347563065b4a1e4897cc535dbd7949dabea5caccb24ce79593e0d1ca695796f4',1,'BackgroundCellChannelModel::RAYLEIGH()'],['../class_lte_realistic_channel_model.html#a695160b80aef4c37b0804072f15dae7fa49aff0854c48a5d851b6237f624ac98c',1,'LteRealisticChannelModel::RAYLEIGH()']]],
+  ['real_4',['REAL',['../_lte_common_enum__m_8h.html#aec9463e9d614d4b0a671adc295794a17a053cb139f4b2333482449705c529b1e9',1,'LteCommonEnum_m.h']]],
+  ['red_5',['RED',['../_traffic_light_controller_8h.html#a729c9ccc12f3b6c0fe51cd6be122c811af80f9a890089d211842d59625e561f88',1,'TrafficLightController.h']]],
+  ['reordering_6',['REORDERING',['../class_um_rx_entity.html#a9300ecd22819983ac09eb0d240427dd9afe39805145c470eec6ecaf4d027781a5',1,'UmRxEntity']]],
+  ['reordering_5ft_7',['REORDERING_T',['../_n_r_rx_pdcp_entity_8h.html#ac4ae2b6a3ae2efdcc13077550609f4f7a6a92b56dc2634d6c73e0788613ac93d1',1,'REORDERING_T():&#160;NRRxPdcpEntity.h'],['../_lte_rlc_defs_8h.html#ab8f47db09bf3eac1a75ff377aefc0ae4a6a92b56dc2634d6c73e0788613ac93d1',1,'REORDERING_T():&#160;LteRlcDefs.h']]],
+  ['replace_8',['replace',['../namespacenlohmann_1_1detail.html#a5a76b60b26dc8c47256a996d18d967dfa9dde360102c103867bd2f45872f1129c',1,'nlohmann::detail']]],
+  ['robust_5fcqi_9',['ROBUST_CQI',['../_lte_common_enum__m_8h.html#a42db91380c65f02fc439829dce30325aa9b8021f0f78f1e26fb75841451dcf434',1,'LteCommonEnum_m.h']]],
+  ['rtvideostreaming_5fcommand_10',['RTVIDEOSTREAMING_COMMAND',['../_r_t_video_streaming_packet___types_8h.html#ab57d341af3ce85ecc82c5ac7a4f0edbcad7c4bd5c23939f0b92fe0cbbfb499821',1,'RTVideoStreamingPacket_Types.h']]],
+  ['rtvideostreaming_5fframe_11',['RTVIDEOSTREAMING_FRAME',['../_r_t_video_streaming_packet___types_8h.html#ab57d341af3ce85ecc82c5ac7a4f0edbca98f9b4d15d0af4d0dbb3eddb56bd5853',1,'RTVideoStreamingPacket_Types.h']]],
+  ['rtvideostreaming_5fsegment_12',['RTVIDEOSTREAMING_SEGMENT',['../_r_t_video_streaming_packet___types_8h.html#ab57d341af3ce85ecc82c5ac7a4f0edbca7c3120176a630797a38c5aa3e6f0176f',1,'RTVideoStreamingPacket_Types.h']]],
+  ['ru1_13',['RU1',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81ca86f09d7f664e72d55e67da09e39d6feb',1,'LteCommonEnum_m.h']]],
+  ['ru2_14',['RU2',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81ca970ea2a5506a02e10d2cca3daa73d9e9',1,'LteCommonEnum_m.h']]],
+  ['ru3_15',['RU3',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81cae6aa6baef634c8c175a188150a6a6539',1,'LteCommonEnum_m.h']]],
+  ['ru4_16',['RU4',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81cae93ace34b8fbf015022e5ee81e720783',1,'LteCommonEnum_m.h']]],
+  ['ru5_17',['RU5',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81cae3ff29318ab3fa1eb3cc0421f56fe525',1,'LteCommonEnum_m.h']]],
+  ['ru6_18',['RU6',['../_lte_common_enum__m_8h.html#a0a4cb986ff60692b75e70e6e987db81ca40f3df86d83d2f63a84be17fba453c12',1,'LteCommonEnum_m.h']]],
+  ['rural_5fmacrocell_19',['RURAL_MACROCELL',['../_lte_common_enum__m_8h.html#a2a01e6ae04390e069f7b4810527b775ba5ffb9cd8f258d10ccc5b50c1b8bb0f3c',1,'LteCommonEnum_m.h']]],
+  ['rxharq_5fpdu_5fcorrect_20',['RXHARQ_PDU_CORRECT',['../_lte_common_enum__m_8h.html#ae90985ae0f69bb4a4229ab0548b44b4fa37378a459ad4a89aa8f9a237540962ec',1,'LteCommonEnum_m.h']]],
+  ['rxharq_5fpdu_5fcorrupted_21',['RXHARQ_PDU_CORRUPTED',['../_lte_common_enum__m_8h.html#ae90985ae0f69bb4a4229ab0548b44b4fabb2e07b082bb1213014d126c2be69ade',1,'LteCommonEnum_m.h']]],
+  ['rxharq_5fpdu_5fempty_22',['RXHARQ_PDU_EMPTY',['../_lte_common_enum__m_8h.html#ae90985ae0f69bb4a4229ab0548b44b4fafc0a6006bf74b5a68ff2e0bd545133a6',1,'LteCommonEnum_m.h']]],
+  ['rxharq_5fpdu_5fevaluating_23',['RXHARQ_PDU_EVALUATING',['../_lte_common_enum__m_8h.html#ae90985ae0f69bb4a4229ab0548b44b4faf3e2fd5e45f671b70e32d8d96891ab12',1,'LteCommonEnum_m.h']]]
+];

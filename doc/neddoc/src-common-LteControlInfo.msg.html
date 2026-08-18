@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteControlInfo.msg</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteControlInfo.msg</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <h2 class="comptitle">Msg File src/common/LteControlInfo.msg</h2>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a href="LteControlInfo.html">LteControlInfo</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>@class <a href="LteControlInfo.html">LteControlInfo</a>
+@brief Base class for <a href="FlowControlInfo.html">FlowControlInfo</a> and <a href="UserControlInfo.html">UserControlInfo</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="FlowControlInfo.html">FlowControlInfo</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>@class <a href="FlowControlInfo.html">FlowControlInfo</a>
+@brief contains information flowing from LteIp to Mac</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="UserControlInfo.html">UserControlInfo</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>@class <a href="UserControlInfo.html">UserControlInfo</a>
+@brief contains information flowing from Mac to Phy</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+//                  Simu5G
+//
+// Authors: Giovanni Nardini, Giovanni Stea, Antonio Virdis (University of Pisa)
+//
+// This file is part of a software released under the license included in file
+// &quot;license.pdf&quot;. Please read LICENSE and README files before using it.
+// The above files and the present reference are part of the software itself,
+// and cannot be removed from it.
+//
+</span><span style="color: #000000; ">
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">.</span><span style="color: #000000; ">common</span><span style="color: #000000; ">.</span><span style="color: #000000; ">INETDefs</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">common</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteCommon</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">.</span><span style="color: #000000; ">common</span><span style="color: #000000; ">.</span><span style="color: #000000; ">TagBase</span><span style="color: #000000; ">;
+
+
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePhyFrameType</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteRlcType</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">TxMode</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">Direction</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">ApplicationType</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteTrafficClass</span><span style="color: #000000; ">;
+
+</span><span style="color: #808080; font-style: italic; ">//
+// Control info usage in Simu5G simulator
+//
+// - FlowControlInfo contains information with flow granularity.
+//   It is used from Ip2Nic to Mac.
+//
+// - UserControlInfo contains information with user granularity.
+//   It is used from Mac to Phy.
+//
+// Both FlowControlInfo and UserControlInfo inherit from LteControlInfo
+// to avoid replication of common parts.
+//
+// The Mac layer receives packets (MAC sdu) with FlowControlInfo attached
+// and creates a MAC pdu with UserControlInfo attached.
+// The MacPduMaker does the job.
+//
+// NOTE: a MAC pdu contains different MAC sdus that may belong to different flows.
+//
+</span><span style="color: #000000; ">
+</span><span style="color: #808080; font-style: italic; ">//
+// @class LteControlInfo
+// @brief Base class for FlowControlInfo and UserControlInfo
+//
+// This class contains information present in both Flow and User ControlInfo:
+// - Source MAC Node ID
+// - Destination MAC Node ID
+//
+</span><span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteControlInfo</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">::</span><span style="color: #000000; ">TagBase</span><span style="color: #000000; "> {
+    </span><span style="color: #cccccc; font-style: italic; ">//# Information shared between FlowControlInfo and UserControlInfo
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">sourceId</span><span style="color: #000000; ">;                                     </span><span style="color: #808080; font-style: italic; ">// Source MacNodeId
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">destId</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// Destination MacNodeId
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">short</span><span style="color: #000000; "> </span><span style="color: #000000; ">direction</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">Direction</span><span style="color: #000000; ">);            </span><span style="color: #808080; font-style: italic; ">// Traffic Direction (UL, DL, D2D)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">d2dTxPeerId</span><span style="color: #000000; ">;
+    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">d2dRxPeerId</span><span style="color: #000000; ">;
+
+    </span><span style="color: #cccccc; font-style: italic; ">//# Traffic Control Information
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">short</span><span style="color: #000000; "> </span><span style="color: #000000; ">application</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">ApplicationType</span><span style="color: #000000; ">);    </span><span style="color: #808080; font-style: italic; ">// Application Type
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">short</span><span style="color: #000000; "> </span><span style="color: #000000; ">traffic</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">LteTrafficClass</span><span style="color: #000000; ">);        </span><span style="color: #808080; font-style: italic; ">// Lte Traffic Type
+</span><span style="color: #000000; ">
+    </span><span style="color: #cccccc; font-style: italic; ">//# RLC Control Information
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">short</span><span style="color: #000000; "> </span><span style="color: #000000; ">rlcType</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">LteRlcType</span><span style="color: #000000; ">);            </span><span style="color: #808080; font-style: italic; ">// RLC Traffic Type
+</span><span style="color: #000000; ">
+    </span><span style="color: #cccccc; font-style: italic; ">//# Connection Information
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">lcid</span><span style="color: #000000; ">;                                        </span><span style="color: #808080; font-style: italic; ">// Logical Connection Identifier
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">int32</span><span style="color: #000000; "> </span><span style="color: #000000; ">multicastGroupId</span><span style="color: #000000; "> = -</span><span style="color: #008000; ">1</span><span style="color: #000000; ">;                        </span><span style="color: #808080; font-style: italic; ">// Identifier for a multicast group (it is in range [0:[2^28)-1] ) 
+</span><span style="color: #000000; ">                                                        </span><span style="color: #808080; font-style: italic; ">// For unicast communications, this field is -1
+</span><span style="color: #000000; ">      
+                                                          
+}
+
+</span><span style="color: #808080; font-style: italic; ">//
+// @class FlowControlInfo
+// @brief contains information flowing from LteIp to Mac
+//
+// It contains the following information:
+// - IP Control Informations: the four tuple, a sequence number and
+//   the header size (IP + Transport) to be used by pdcp ROHC.
+// - Traffic Control Informations: Application, Direction, Traffic
+// - RLC Control Informations: the traffic type (TM, UM, AM)
+// - Connection information: Logical CID
+//
+</span><span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">FlowControlInfo</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteControlInfo</span><span style="color: #000000; "> {
+    </span><span style="color: #cccccc; font-style: italic; ">//# IP Control Information
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">uint32</span><span style="color: #000000; "> </span><span style="color: #000000; ">srcAddr</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// source IP
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint32</span><span style="color: #000000; "> </span><span style="color: #000000; ">dstAddr</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// destination IP
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">uint16</span><span style="color: #000000; "> </span><span style="color: #000000; ">typeOfService</span><span style="color: #000000; ">;								  </span><span style="color: #808080; font-style: italic; ">// IP Type Of Service
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">sequenceNumber</span><span style="color: #000000; ">;                          </span><span style="color: #808080; font-style: italic; ">// packet sequence number
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">headerSize</span><span style="color: #000000; ">;                                       </span><span style="color: #808080; font-style: italic; ">// IP + Transport header size (used by pdcp ROHC)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">useNR</span><span style="color: #000000; "> = </span><span style="color: #008000; ">false</span><span style="color: #000000; ">;									  </span><span style="color: #808080; font-style: italic; ">// flag for sending this packet using NR
+</span><span style="color: #000000; ">}
+
+</span><span style="color: #808080; font-style: italic; ">//
+// @class UserControlInfo
+// @brief contains information flowing from Mac to Phy
+//
+// It contains the following information:
+// - H-ARQ Control Information
+// - PHY Control Informations: Broadcast, Corruption, Type,
+//   txMode, Resource blocks used, RemoteSet
+//
+</span><span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">UserControlInfo</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteControlInfo</span><span style="color: #000000; "> {
+    </span><span style="color: #000000; font-weight: bold; ">@customize</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+
+    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">isNr</span><span style="color: #000000; "> = </span><span style="color: #008000; ">false</span><span style="color: #000000; ">;
+    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">carrierFrequency</span><span style="color: #000000; ">;         </span><span style="color: #808080; font-style: italic; ">// carrier frequency
+</span><span style="color: #000000; ">
+    </span><span style="color: #cccccc; font-style: italic; ">//# H-ARQ Control Information
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">char</span><span style="color: #000000; "> </span><span style="color: #000000; ">acid</span><span style="color: #000000; ">;                </span><span style="color: #808080; font-style: italic; ">// H-ARQ process identifier
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">char</span><span style="color: #000000; "> </span><span style="color: #000000; ">cw</span><span style="color: #000000; ">;                </span><span style="color: #808080; font-style: italic; ">// H-ARQ codeword identifier
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">char</span><span style="color: #000000; "> </span><span style="color: #000000; ">txNumber</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;            </span><span style="color: #808080; font-style: italic; ">// number of (re)transmissions for the same pdu (1, 2, 3, 4)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">ndi</span><span style="color: #000000; "> = </span><span style="color: #008000; ">true</span><span style="color: #000000; ">;                    </span><span style="color: #808080; font-style: italic; ">// new data indicator (new data overwrites a process content if present)
+</span><span style="color: #000000; ">
+    </span><span style="color: #cccccc; font-style: italic; ">//# PHY Control Informations
+</span><span style="color: #000000; ">
+    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">isCorruptible</span><span style="color: #000000; ">;                                </span><span style="color: #808080; font-style: italic; ">// Frame is corruptible
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">isBroadcast</span><span style="color: #000000; "> = </span><span style="color: #008000; ">false</span><span style="color: #000000; ">;                        </span><span style="color: #808080; font-style: italic; ">// Broadcast packet
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">deciderResult</span><span style="color: #000000; ">;                                </span><span style="color: #808080; font-style: italic; ">// Decider result
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">blerTh</span><span style="color: #000000; ">;                                    </span><span style="color: #808080; font-style: italic; ">// Calculated BLER threshold for this transmission
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">blerValue</span><span style="color: #000000; ">;                                </span><span style="color: #808080; font-style: italic; ">// Extracted BLER for this transmission (blerValue &gt; blerTh ==&gt; corrupted)
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">short</span><span style="color: #000000; "> </span><span style="color: #000000; ">txMode</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">TxMode</span><span style="color: #000000; ">);                </span><span style="color: #808080; font-style: italic; ">// Traffic Type
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">frameType</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">enum</span><span style="color: #000000; ">(</span><span style="color: #000000; ">LtePhyFrameType</span><span style="color: #000000; ">);    </span><span style="color: #808080; font-style: italic; ">// Frame Type
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">txPower</span><span style="color: #000000; ">;                                    </span><span style="color: #808080; font-style: italic; ">//Transmission Power
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">d2dTxPower</span><span style="color: #000000; ">;                                 </span><span style="color: #808080; font-style: italic; ">//D2D Transmission Power (used for feedback reporting of D2D links
+</span><span style="color: #000000; ">    </span><span style="color: #808080; font-style: italic; ">// blocks granted on all Remotes, all Bands
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">totalGrantedBlocks</span><span style="color: #000000; ">;
+    
+    </span><span style="color: #000080; font-weight: bold; ">unsigned</span><span style="color: #000000; "> </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">grantId</span><span style="color: #000000; ">;		</span><span style="color: #808080; font-style: italic; ">// grantId related to the grand that allowed the sending of a MEC PDU (used only for MAC PDU sent by UEs)
+</span><span style="color: #000000; ">
+    </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">    </span><span style="color: #cccccc; font-style: italic; ">//# Follows a list of elements only present in
+</span><span style="color: #000000; ">    </span><span style="color: #cccccc; font-style: italic; ">//# the customized class (see LteControlInfo.h):
+</span><span style="color: #000000; ">    </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">    </span><span style="color: #cccccc; font-style: italic; ">//# RemoteSet ru;                                // Remote Antenna Set
+</span><span style="color: #000000; ">    </span><span style="color: #cccccc; font-style: italic; ">//# RbMap grantedBlocks;                        // Blocks allocated per Remote, per Band.
+</span><span style="color: #000000; ">}
+
+
+</span></pre>
+
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>
