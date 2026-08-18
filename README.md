@@ -3,7 +3,7 @@ Extension of Simu5G library enabling D2D communication based on relays that supp
 
 This version requires OMNeT++ 6.0.1 and INET 4.4
 
-Dont hesitate to contact me for any question : Wajdi.Elleuch[AT]imt-nord-euroe.fr
+For any questions or further information, please feel free to contact me at Wajdi.Elleuch[AT]imt-nord-europe.fr.
 
 ## License
 This project is based on OMNeT++ and Simu5G, which are released under the Academic Public License (APL).  
