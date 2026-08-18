@@ -1,0 +1,237 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteNicBase.ned</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteNicBase.ned</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <h2 class="comptitle">NED File src/stack/LteNicBase.ned</h2>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicBase" href="simu5g.stack.LteNicBase.html">LteNicBase</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Base module for the LTE Stack.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+//                  Simu5G
+//
+// Authors: Giovanni Nardini, Giovanni Stea, Antonio Virdis (University of Pisa)
+//
+// This file is part of a software released under the license included in file
+// &quot;license.pdf&quot;. Please read LICENSE and README files before using it.
+// The above files and the present reference are part of the software itself,
+// and cannot be removed from it.
+//
+</span><span style="color: #000000; ">
+
+</span><span style="color: #800000; font-weight: bold; ">package</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">;
+
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">.</span><span style="color: #000000; ">linklayer</span><span style="color: #000000; ">.</span><span style="color: #000000; ">contract</span><span style="color: #000000; ">.</span><span style="color: #000000; ">IWirelessInterface</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">.</span><span style="color: #000000; ">networklayer</span><span style="color: #000000; ">.</span><span style="color: #000000; ">common</span><span style="color: #000000; ">.</span><span style="color: #000000; ">NetworkInterface</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LtePhy</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">mac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteMac</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">pdcp_rrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LtePdcpRrc</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">feedback</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteDlFeedbackGenerator</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteRlc</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">.</span><span style="color: #000000; ">INetworkLayer2CellularNic</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">.</span><span style="color: #000000; ">IP2Nic</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">backgroundTrafficGenerator</span><span style="color: #000000; ">.</span><span style="color: #000000; ">BackgroundTrafficGenerator</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">compManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteCompManager</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">d2dModeSelection</span><span style="color: #000000; ">.</span><span style="color: #000000; ">D2DModeSelection</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">handoverManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteHandoverManager</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">dualConnectivityManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">DualConnectivityManager</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ChannelModel</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteChannelModelInterface</span><span style="color: #000000; ">;
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">x2</span><span style="color: #000000; ">.</span><span style="color: #000000; ">LteX2Manager</span><span style="color: #000000; ">;
+
+</span><span style="color: #800000; font-weight: bold; ">import</span><span style="color: #000000; "> </span><span style="color: #000000; ">simu5g</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stack</span><span style="color: #000000; ">.</span><span style="color: #000000; ">packetFlowManager</span><span style="color: #000000; ">.</span><span style="color: #000000; ">PacketFlowManager</span><span style="color: #000000; ">;
+</span><span style="color: #808080; font-style: italic; ">//
+// Base module for the LTE Stack.
+//
+</span><span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteNicBase</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">NetworkInterface</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">ICellularNic</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+
+        </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(::</span><span style="color: #000000; ">inet</span><span style="color: #000000; ">::</span><span style="color: #000000; ">NetworkInterface</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/ifcard;bgb=704,443;bgl=3&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">isWireless</span><span style="color: #000000; "> = </span><span style="color: #008000; ">true</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">routingTableModule</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePdcpRrcType</span><span style="color: #000000; ">;      </span><span style="color: #808080; font-style: italic; ">// One of: &quot;LtePdcpRrcUe&quot;, &quot;LtePdcpRrcEnb&quot;, &quot;LtePdcpRrcUeD2D&quot;, &quot;LtePdcpRrcEnbD2D&quot;
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacType</span><span style="color: #000000; ">;          </span><span style="color: #808080; font-style: italic; ">// One of: &quot;LteMacUe&quot;, &quot;LteMacEnb&quot;, &quot;LteMacUeD2D&quot;, &quot;LteMacEnbD2D&quot;
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">PacketFlowManagerType</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">// One of: &quot;PacketFlowManagerUe&quot;, &quot;PacketFlowManagerUe&quot;
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasRNISupport</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">nodeType</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">processingDelayIn</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">s</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);   </span><span style="color: #808080; font-style: italic; ">// additional processing delay for incoming ip packets
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">processingDelayOut</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">s</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);   </span><span style="color: #808080; font-style: italic; ">// additional processing delay for outgoing ip packets
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteChannelModelType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteRealisticChannelModel&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; ">;            </span><span style="color: #808080; font-style: italic; ">// inherit the value from the parent module
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">dualConnectivityEnabled</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">numCarriers</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">1</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">address</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@mutable</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;auto&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Gates connecting UE/eNB and LTE Stack
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Control Ports
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">EUTRAN_RRC_Sap</span><span style="color: #000000; ">;   </span><span style="color: #808080; font-style: italic; ">// Control of RRC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">upperLayerIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">upperLayerOut</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">radioIn</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;  </span><span style="color: #808080; font-style: italic; ">// to receive messages sent using sendDirect()
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrRadioIn</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;</span><span style="color: #808080; font-style: italic; ">// for NR support
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2</span><span style="color: #000000; ">[] </span><span style="color: #000000; font-weight: bold; ">@loose</span><span style="color: #000000; ">;     </span><span style="color: #808080; font-style: italic; ">// optional x2 manager
+</span><span style="color: #000000; ">
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+        </span><span style="color: #808080; font-style: italic; ">// bridge between radio nic and network layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">: &lt;</span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;IP2Nic&quot;</span><span style="color: #000000; ">)&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">INetworkLayer2CellularNic</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; ">nodeType</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">nodeType</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; ">routingTableModule</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">routingTableModule</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=362,67&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// PDCP-RRC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">LtePdcpRrcType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePdcpRrc</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=362,141&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// RLC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">: </span><span style="color: #000000; ">LteRlc</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=362,226&quot;</span><span style="color: #000000; ">);
+            </span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; ">;
+        }
+        </span><span style="color: #808080; font-style: italic; ">// MAC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">mac</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">LteMacType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMac</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=363,314&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// LtePhy submodule
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">phy</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePhy</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=363,389&quot;</span><span style="color: #000000; ">);
+            </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #000000; ">channelModel</span><span style="color: #000000; ">[</span><span style="color: #000000; ">numCarriers</span><span style="color: #000000; ">]: &lt;</span><span style="color: #000000; ">LteChannelModelType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteChannelModelInterface</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=100,389&quot;</span><span style="color: #000000; ">);
+        }
+
+         		</span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Modules used to take trace of PDCP pkt flow
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">packetFlowManager</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">PacketFlowManagerType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">PacketFlowManager</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasRNISupport</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=69,299&quot;</span><span style="color: #000000; ">);
+        }
+
+    </span><span style="color: #800000; font-weight: bold; ">connections</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">allowunconnected</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">.</span><span style="color: #000000; ">stackNic</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">DataPort</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Internal LTE Stack Connections
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">
+        </span><span style="color: #000000; ">EUTRAN_RRC_Sap</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">EUTRAN_RRC_Sap</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# PDCP &lt;-&gt; RLC
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">UM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">UM_Sap</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">AM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">AM_Sap</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">TM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">TM_Sap</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# RLC &lt;-&gt; MAC
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">RLC_to_MAC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">mac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">RLC_to_MAC</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">rlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_RLC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">mac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_RLC</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Connections from LTE Stack to radio interface
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">mac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_PHY</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperGateIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">mac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">PHY_to_MAC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperGateOut</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# external: lower connection
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">radioIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">phy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">radioIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperLayerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> {  </span><span style="color: #000000; ">delay</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">processingDelayOut</span><span style="color: #000000; ">; } </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">upperLayerOut</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">upperLayerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> {  </span><span style="color: #000000; ">delay</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">processingDelayIn</span><span style="color: #000000; ">; } </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">ip2nic</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperLayerIn</span><span style="color: #000000; ">;
+}
+
+</span></pre>
+
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

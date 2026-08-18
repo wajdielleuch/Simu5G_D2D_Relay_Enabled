@@ -1,0 +1,489 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteMacEnb</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteMacEnb</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack_mac">simu5g.stack.mac</a></p>
+<h2 class="comptitle" style="float: left;">LteMacEnb</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_lte_mac_enb.html">C++ definition</a></p>
+
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> MAC layer of LTE stack</p>
+<img src="simu5g.stack.mac.LteMacEnb-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.stack.mac.LteMacEnb.html" title="LteMacEnb" alt="LteMacEnb" coords="0,34,119,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.mac.LteMacEnb-inheritance.svg"></object>
+<h3 class="subtitle">Known subclasses</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMacEnbD2D" href="simu5g.stack.mac.LteMacEnbD2D.html">LteMacEnbD2D</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> MAC layer of LTE stack with support for D2D-capable UEs</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMacBase" href="simu5g.stack.mac.LteMacBase.html">LteMacBase</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p>Base module for the MAC layer of LTE Stack.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceName</td>
+      <td>string</td>
+      <td>"cellular"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>muMimo</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>harqProcesses</td>
+      <td>int</td>
+      <td>8</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>maxHarqRtx</td>
+      <td>int</td>
+      <td>3</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>harqFbEvaluationTimer</td>
+      <td>int</td>
+      <td>4</td>
+      <td>
+<p>number of slots for sending back HARQ FB</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>statDisplay</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>amcType</td>
+      <td>string</td>
+      <td>"LteAmc"</td>
+      <td>
+<p>AMC Type:  "LteAmc", "NRAmc"</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>amcMode</td>
+      <td>string</td>
+      <td>"AUTO"</td>
+      <td>
+<p>AMC Mode:  "auto", "piloted", "multi", "das", "D2D"</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>muMimoMinDistance</td>
+      <td>int</td>
+      <td>50</td>
+      <td>
+<p>Min disance used to pair two MuMimo UE</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>rbAllocationType</td>
+      <td>string</td>
+      <td>"localized"</td>
+      <td>
+<p>resource allocation type ("distributed" or "localized")</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>summaryLowerBound</td>
+      <td>double</td>
+      <td>5ms</td>
+      <td>
+<p>summary feedback confidence function lower bound</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>summaryUpperBound</td>
+      <td>double</td>
+      <td>20ms</td>
+      <td>
+<p>summary feedback confidence function upper bound</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>fbhbCapacityDl</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in DL (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>fbhbCapacityUl</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in UL (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>fbhbCapacityD2D</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>FeedBack Historical Base capacity in D2D (number of stored feedback samples per UE)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>pmiWeight</td>
+      <td>double</td>
+      <td>0.0</td>
+      <td>
+<p>wideband PMI generation parameter (0.0 means "use the mean value" )</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>cqiWeight</td>
+      <td>double</td>
+      <td>0.0</td>
+      <td>
+<p>wideband CQI generation parameter (0.0 means "use the mean value" )</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>eNodeBCount</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>number of eNodeBs - set to 0 if unknown</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>schedulingDisciplineDl</td>
+      <td>string</td>
+      <td>"MAXCI"</td>
+      <td>
+<p>Scheduling discipline. See LteCommon.h for discipline meaning.</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>schedulingDisciplineUl</td>
+      <td>string</td>
+      <td>"MAXCI"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>pfAlpha</td>
+      <td>double</td>
+      <td>0.95</td>
+      <td>
+<p>Proportional Fair parameters</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>pilotMode</td>
+      <td>string</td>
+      <td>"ROBUST_CQI"</td>
+      <td>
+<p>one of MIN_CQI, MAX_CQI, AVG_CQI, ROBUST_CQI</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/mac</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>LteMacEnb</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>RLC_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>RLC to MAC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>MAC_to_RLC</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to RLC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>PHY_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>PHY to MAC</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>MAC_to_PHY</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to PHY</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>avgServedBlocksUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>avgServedBlocksDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>avgServedBlocksUl</td>
+      <td>Average number of allocated Resource Blocks in the Dl</td>
+      <td>avgServedBlocksUl</td>
+      <td>mean, vector</td>
+      <td>blocks</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>avgServedBlocksDl</td>
+      <td>Average number of allocated Resource Blocks in the Dl</td>
+      <td>avgServedBlocksDl</td>
+      <td>mean, vector</td>
+      <td>blocks</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// eNodeB MAC layer of LTE stack
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacEnb</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacBase</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+
+        </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteMacEnb&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# volatile xml optSolution = default(xmldoc(&quot;solution.sol&quot;));
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# AMC Parameters
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">
+        </span><span style="color: #808080; font-style: italic; ">// AMC Type:  &quot;LteAmc&quot;, &quot;NRAmc&quot;
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">amcType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;LteAmc&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// AMC Mode:  &quot;auto&quot;, &quot;piloted&quot;, &quot;multi&quot;, &quot;das&quot;, &quot;D2D&quot;
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">amcMode</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;AUTO&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">//Min disance used to pair two MuMimo UE
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">muMimoMinDistance</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">50</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// resource allocation type (&quot;distributed&quot; or &quot;localized&quot;)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">rbAllocationType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;localized&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// summary feedback confidence function lower bound
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">summaryLowerBound</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">s</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">5</span><span style="color: #000000; ">ms</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// summary feedback confidence function upper bound
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">summaryUpperBound</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">s</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">20</span><span style="color: #000000; ">ms</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// FeedBack Historical Base capacity in DL (number of stored feedback samples per UE)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">fbhbCapacityDl</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">5</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// FeedBack Historical Base capacity in UL (number of stored feedback samples per UE)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">fbhbCapacityUl</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">5</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// FeedBack Historical Base capacity in D2D (number of stored feedback samples per UE)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">fbhbCapacityD2D</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">5</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// wideband PMI generation parameter (0.0 means &quot;use the mean value&quot; )
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">pmiWeight</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// wideband CQI generation parameter (0.0 means &quot;use the mean value&quot; )
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">cqiWeight</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// number of eNodeBs - set to 0 if unknown
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">eNodeBCount</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# eNb Scheduler Parameters
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">// Scheduling discipline. See LteCommon.h for discipline meaning.
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">schedulingDisciplineDl</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;MAXCI&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">schedulingDisciplineUl</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;MAXCI&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// Proportional Fair parameters
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">pfAlpha</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">95</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">pilotMode</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;ROBUST_CQI&quot;</span><span style="color: #000000; ">); </span><span style="color: #808080; font-style: italic; ">// one of MIN_CQI, MAX_CQI, AVG_CQI, ROBUST_CQI
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Statistics related to resource blocks occupancy
+</span><span style="color: #000000; ">        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">avgServedBlocksDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">avgServedBlocksDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Average number of allocated Resource Blocks in the Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;blocks&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;avgServedBlocksDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">avgServedBlocksUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">avgServedBlocksUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Average number of allocated Resource Blocks in the Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;blocks&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;avgServedBlocksUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+}
+
+</span></pre>
+File: <a href="src-stack-mac-LteMacEnb.ned.html">src/stack/mac/LteMacEnb.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

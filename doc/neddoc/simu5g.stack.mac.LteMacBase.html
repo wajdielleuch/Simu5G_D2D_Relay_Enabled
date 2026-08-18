@@ -1,0 +1,730 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>LteMacBase</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">LteMacBase</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack_mac">simu5g.stack.mac</a></p>
+<h2 class="comptitle" style="float: left;">LteMacBase</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_lte_mac_base.html">C++ definition</a></p>
+
+<p>Base module for the MAC layer of LTE Stack.</p>
+<img src="simu5g.stack.mac.LteMacBase-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.stack.mac.LteMacBase.html" title="LteMacBase" alt="LteMacBase" coords="0,34,125,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.mac.LteMacBase-inheritance.svg"></object>
+<h3 class="subtitle">Known subclasses</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMacEnb" href="simu5g.stack.mac.LteMacEnb.html">LteMacEnb</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> MAC layer of LTE stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMacUe" href="simu5g.stack.mac.LteMacUe.html">LteMacUe</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p>User Equipment MAC layer of LTE stack</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>interfaceName</td>
+      <td>string</td>
+      <td>"cellular"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>muMimo</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>harqProcesses</td>
+      <td>int</td>
+      <td>8</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>maxHarqRtx</td>
+      <td>int</td>
+      <td>3</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqFbEvaluationTimer</td>
+      <td>int</td>
+      <td>4</td>
+      <td>
+<p>number of slots for sending back HARQ FB</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>statDisplay</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/mac</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>RLC_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>RLC to MAC</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>MAC_to_RLC</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to RLC</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>PHY_to_MAC</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>PHY to MAC</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>MAC_to_PHY</td>
+      <td>output</td>
+      <td></td>
+      <td>
+<p>MAC to PHY</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macDelayUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRateUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macPacketLossUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_1st_Ul</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macThroughputUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqTxAttemptsDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_3rd_Ul</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macThroughputDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqTxAttemptsUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macPacketLossDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_1st_Dl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>sentPacketToLowerLayer</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>receivedPacketFromUpperLayer</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>sentPacketToUpperLayer</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_2nd_Dl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_4th_Dl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowD2D</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macDelayDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>receivedPacketFromLowerLayer</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowUl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRateDl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_3rd_Dl</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_2nd_Ul</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_4th_Ul</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputUl</td>
+      <td>Cell Throughput at the MAC layer UL</td>
+      <td>macCellThroughputUl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossUl</td>
+      <td>Mac Cell Packet Loss Ul</td>
+      <td>macCellPacketLossUl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macDelayUl</td>
+      <td>Delay at the MAC layer UL</td>
+      <td>macDelayUl</td>
+      <td>mean, vector</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRateUl</td>
+      <td>Harq Error Rate Ul</td>
+      <td>harqErrorRateUl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macPacketLossUl</td>
+      <td>Mac Packet Loss Ul</td>
+      <td>macPacketLossUl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_1st_Ul</td>
+      <td>Harq Error Rate Ul (1st tx)</td>
+      <td>harqErrorRate_1st_Ul</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macThroughputUl</td>
+      <td>Throughput at the MAC layer UL</td>
+      <td>macThroughputUl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqTxAttemptsDl</td>
+      <td>Harq Tx Attempts Dl</td>
+      <td>harqTxAttemptsDl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowDl</td>
+      <td>Mac buffer overflow as function of time</td>
+      <td>macBufferOverFlowDl</td>
+      <td>mean</td>
+      <td>Byte/s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_3rd_Ul</td>
+      <td>Harq Error Rate Ul (3rd tx)</td>
+      <td>harqErrorRate_3rd_Ul</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellThroughputDl</td>
+      <td>Cell Throughput at the MAC layer DL</td>
+      <td>macCellThroughputDl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macCellPacketLossDl</td>
+      <td>Mac Cell Packet Loss Dl</td>
+      <td>macCellPacketLossDl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macThroughputDl</td>
+      <td>Throughput at the MAC layer DL</td>
+      <td>macThroughputDl</td>
+      <td>mean</td>
+      <td>Bps</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqTxAttemptsUl</td>
+      <td>Harq Tx Attempts Ul</td>
+      <td>harqTxAttemptsUl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macPacketLossDl</td>
+      <td>Mac Packet Loss Dl</td>
+      <td>macPacketLossDl</td>
+      <td>mean</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_1st_Dl</td>
+      <td>Harq Error Rate Dl (1st tx)</td>
+      <td>harqErrorRate_1st_Dl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>sentPacketToLowerLayer</td>
+      <td></td>
+      <td>sentPacketToLowerLayer</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>receivedPacketFromUpperLayer</td>
+      <td></td>
+      <td>receivedPacketFromUpperLayer</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>sentPacketToUpperLayer</td>
+      <td></td>
+      <td>sentPacketToUpperLayer</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_2nd_Dl</td>
+      <td>Harq Error Rate Dl (2nd tx)</td>
+      <td>harqErrorRate_2nd_Dl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_4th_Dl</td>
+      <td>Harq Error Rate Dl (4th tx)</td>
+      <td>harqErrorRate_4th_Dl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowD2D</td>
+      <td>Mac buffer overflow as function of time</td>
+      <td>macBufferOverFlowD2D</td>
+      <td>mean</td>
+      <td>Byte/s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>macDelayDl</td>
+      <td>Delay at the MAC layer UL</td>
+      <td>macDelayDl</td>
+      <td>mean, vector</td>
+      <td>s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>receivedPacketFromLowerLayer</td>
+      <td></td>
+      <td>receivedPacketFromLowerLayer</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>macBufferOverFlowUl</td>
+      <td>Mac buffer overflow as function of time</td>
+      <td>macBufferOverFlowUl</td>
+      <td>mean</td>
+      <td>Byte/s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRateDl</td>
+      <td>Harq Error Rate Dl</td>
+      <td>harqErrorRateDl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_3rd_Dl</td>
+      <td>Harq Error Rate Dl (3rd tx)</td>
+      <td>harqErrorRate_3rd_Dl</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_2nd_Ul</td>
+      <td>Harq Error Rate Ul (2nd tx)</td>
+      <td>harqErrorRate_2nd_Ul</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>harqErrorRate_4th_Ul</td>
+      <td>Harq Error Rate Ul (4th tx)</td>
+      <td>harqErrorRate_4th_Ul</td>
+      <td>mean, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// Base module for the MAC layer of LTE Stack.
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMacBase</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMac</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/mac&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">interfaceName</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;cellular&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# Mac Queues
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">queueSize</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">B</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">2</span><span style="color: #000000; ">MiB</span><span style="color: #000000; ">);              </span><span style="color: #808080; font-style: italic; ">// MAC Buffers queue size
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//# Mac MIB
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">muMimo</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# H-ARQ
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">harqProcesses</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">8</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">maxHarqRtx</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">3</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">harqFbEvaluationTimer</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">4</span><span style="color: #000000; ">);              </span><span style="color: #808080; font-style: italic; ">// number of slots for sending back HARQ FB
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//# Statistics display (in GUI)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">statDisplay</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Statistics recording
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macDelayDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macDelayDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the MAC layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macDelayDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macThroughputDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macThroughputDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the MAC layer DL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macThroughputDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macDelayUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macDelayUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Delay at the MAC layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macDelayUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macThroughputUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macThroughputUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Throughput at the MAC layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macThroughputUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Cell Throughput at the MAC layer UL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellThroughputUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellThroughputDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Cell Throughput at the MAC layer DL&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Bps&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellThroughputDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac Cell Packet Loss Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellPacketLossDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macCellPacketLossUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac Cell Packet Loss Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macCellPacketLossUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macPacketLossUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macPacketLossUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac Packet Loss Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macPacketLossUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macPacketLossDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macPacketLossDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac Packet Loss Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macPacketLossDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac buffer overflow as function of time&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Byte/s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macBufferOverFlowDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac buffer overflow as function of time&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Byte/s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macBufferOverFlowUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowD2D</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">macBufferOverFlowD2D</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Mac buffer overflow as function of time&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Byte/s&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;macBufferOverFlowD2D&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRateUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRateUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRateUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRateDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRateDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRateDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqTxAttemptsDl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqTxAttemptsDl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Tx Attempts Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqTxAttemptsDl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqTxAttemptsUl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqTxAttemptsUl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Tx Attempts Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqTxAttemptsUl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_1st_Ul</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_1st_Ul</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Ul (1st tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_1st_Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_1st_Dl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_1st_Dl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Dl (1st tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_1st_Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_2nd_Ul</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_2nd_Ul</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Ul (2nd tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_2nd_Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_2nd_Dl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_2nd_Dl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Dl (2nd tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_2nd_Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_3rd_Ul</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_3rd_Ul</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Ul (3rd tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_3rd_Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_3rd_Dl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_3rd_Dl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Dl (3rd tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_3rd_Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_4th_Ul</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_4th_Ul</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Ul (4th tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_4th_Ul&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_4th_Dl</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">harqErrorRate_4th_Dl</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Harq Error Rate Dl (4th tx)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;harqErrorRate_4th_Dl&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">mean</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">receivedPacketFromUpperLayer</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">receivedPacketFromUpperLayer</span><span style="color: #000000; ">](</span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;receivedPacketFromUpperLayer&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">count</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;sum(packetBytes)&quot;</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;vector(packetBytes)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">interpolationmode</span><span style="color: #000000; ">=</span><span style="color: #000000; ">none</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">receivedPacketFromLowerLayer</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">receivedPacketFromLowerLayer</span><span style="color: #000000; ">](</span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;receivedPacketFromLowerLayer&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">count</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;sum(packetBytes)&quot;</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;vector(packetBytes)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">interpolationmode</span><span style="color: #000000; ">=</span><span style="color: #000000; ">none</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">sentPacketToUpperLayer</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">sentPacketToUpperLayer</span><span style="color: #000000; ">](</span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;sentPacketToUpperLayer&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">count</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;sum(packetBytes)&quot;</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;vector(packetBytes)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">interpolationmode</span><span style="color: #000000; ">=</span><span style="color: #000000; ">none</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">sentPacketToLowerLayer</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">sentPacketToLowerLayer</span><span style="color: #000000; ">](</span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;sentPacketToLowerLayer&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">count</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;sum(packetBytes)&quot;</span><span style="color: #000000; ">,</span><span style="color: #008000; ">&quot;vector(packetBytes)&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">interpolationmode</span><span style="color: #000000; ">=</span><span style="color: #000000; ">none</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Gates connecting RLC and MAC Layers
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">RLC_to_MAC</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// RLC to MAC
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">MAC_to_RLC</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// MAC to RLC
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Gates connecting MAC and PHY Layers
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">PHY_to_MAC</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// PHY to MAC
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">MAC_to_PHY</span><span style="color: #000000; ">;    </span><span style="color: #808080; font-style: italic; ">// MAC to PHY
+</span><span style="color: #000000; ">}
+
+</span></pre>
+File: <a href="src-stack-mac-LteMacBase.ned.html">src/stack/mac/LteMacBase.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

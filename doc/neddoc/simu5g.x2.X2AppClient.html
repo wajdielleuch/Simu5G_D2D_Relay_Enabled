@@ -1,0 +1,451 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>X2AppClient</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">X2AppClient</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_x2">simu5g.x2</a></p>
+<h2 class="comptitle" style="float: left;">X2AppClient</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_x2_app_client.html">C++ definition</a></p>
+
+<p><a title="simu5g.x2.X2AppClient" href="simu5g.x2.X2AppClient.html">X2AppClient</a></p>
+<p>This module extends the SctpClient application, by adding
+an output gate to send messages to the X2 Manager</p>
+<img src="simu5g.x2.X2AppClient-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.x2.X2AppClient.html" title="X2AppClient" alt="X2AppClient" coords="0,34,129,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.x2.X2AppClient-inheritance.svg"></object>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.LteX2App" href="simu5g.x2.LteX2App.html">LteX2App</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.x2.LteX2App" href="simu5g.x2.LteX2App.html">LteX2App</a></p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.applications.sctpapp.SctpClient" href="../../../inet4.4/doc/neddoc/inet.applications.sctpapp.SctpClient.html">SctpClient</a></td>
+      <td><i>simple&nbsp;module</i></td>
+      <td>
+<p>Client app for SCTP-based request-reply protocols.
+Handles a single session (and SCTP connection) at a time.</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>localAddress</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>comma separated list of addresses</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>localPort</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>port number to listen on</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>connectAddress</td>
+      <td>string</td>
+      <td></td>
+      <td>
+<p>server address (may be symbolic)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>connectPort</td>
+      <td>int</td>
+      <td>5000</td>
+      <td>
+<p>port number to connect to</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>startTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time first session begins</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>numRequestsPerSession</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+<p>number of requests sent per session</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>numPacketsToReceive</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>requestLength</td>
+      <td>int</td>
+      <td>1452</td>
+      <td>
+<p>length of a request (bytes)</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>thinkTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time gap between requests</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>waitToClose</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>time to wait between last message sent and abort</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>reconnectInterval</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>if connection breaks, waits this much before trying to reconnect</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>inboundStreams</td>
+      <td>int</td>
+      <td>17</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>outboundStreams</td>
+      <td>int</td>
+      <td>1</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>echo</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>echoes received packages when true</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>ordered</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>queueSize</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>prMethod</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>0=NONE, 1=PR_TTL, 2=PR_RTX, 3=PR_PRIO, 4=PR_STRRST</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>prValue</td>
+      <td>double</td>
+      <td>0</td>
+      <td>
+<p>for PR-SCTP</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>streamReset</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>streamRequestTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>streamResetType</td>
+      <td>int</td>
+      <td>5</td>
+      <td>
+<p>NO_RESET=5, RESET_OUTGOING=6, RESET_INCOMING=7, RESET_BOTH=8, SSN_TSN=9</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>streamToReset</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>stopTime</td>
+      <td>double</td>
+      <td>-1s</td>
+      <td>
+<p>time of finishing sending, negative values mean forever</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>primaryTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>newPrimary</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>streamRequestLengths</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>streamRequestRatio</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>streamPriorities</td>
+      <td>string</td>
+      <td>""</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>finishEndsSimulation</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>X2AppClient</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>socketIn</td>
+      <td>input</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>socketOut</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>x2ManagerOut</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>packetReceived</td>
+      <td>inet::Packet</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>packetSent</td>
+      <td>inet::Packet</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>echoedPk</td>
+      <td>inet::Packet</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>packetReceived</td>
+      <td>packets received</td>
+      <td>packetReceived</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>packetSent</td>
+      <td>packets sent</td>
+      <td>packetSent</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>echoedPk</td>
+      <td>packets echoed</td>
+      <td>echoedPk</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">// X2AppClient
+//
+// This module extends the SctpClient application, by adding
+// an output gate to send messages to the X2 Manager
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">X2AppClient</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">SctpClient</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;X2AppClient&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">connectPort</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@mutable</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">5000</span><span style="color: #000000; ">); </span><span style="color: #808080; font-style: italic; ">// it will be overwritten by the initialization procedure
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">startTime</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">x2ManagerOut</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@labels</span><span style="color: #000000; ">(</span><span style="color: #000000; ">X2Msg</span><span style="color: #000000; ">);
+}
+
+</span></pre>
+File: <a href="src-x2-X2AppClient.ned.html">src/x2/X2AppClient.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

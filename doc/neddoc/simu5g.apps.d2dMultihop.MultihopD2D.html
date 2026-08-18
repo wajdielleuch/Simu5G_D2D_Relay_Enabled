@@ -1,0 +1,397 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>MultihopD2D</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">MultihopD2D</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_apps_d2dMultihop">simu5g.apps.d2dMultihop</a></p>
+<h2 class="comptitle" style="float: left;">MultihopD2D</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ff000040;">
+    <span class="mdl-chip__text">simple module</span>
+</span><div style="clear: both;"/>
+<p><a class="reference-cpp" href="../doxy/class_multihop_d2_d.html">C++ definition</a></p>
+
+<p><a title="simu5g.apps.d2dMultihop.MultihopD2D" href="simu5g.apps.d2dMultihop.MultihopD2D.html">MultihopD2D</a></p>
+<p>This module implements an application for disseminating event's notificaitons,
+using multihop D2D transmissions. New messages are generated upon the reception
+of external events, signaled by the <a title="simu5g.apps.d2dMultihop.eventGenerator.EventGenerator" href="simu5g.apps.d2dMultihop.eventGenerator.EventGenerator.html">EventGenerator</a> module. The application
+sends the message to an IP multicast address, which is then mapped to D2D
+multicast transmission mode. When the application receives a message, it can
+relay it to the same IP multicast address, in order to extend the coverage
+of the D2D transmission.
+To avoid flooding, two mechanims can be used:</p>
+  <ul><li>specifying a time-to-live (TTL) for the message, which is decreased every time
+  the message is relayed;</li>
+  <li>specifying a target broadcast radius for the message: a node relays the message
+  only if it is located within a configurable distance from the originator.</li></ul>
+<p>Moreover, if Trickle suppression mechanism is enabled, the application avoids
+to relay a message when more than k duplicates have already been received.</p>
+<p>Every message originated by a node is associated to a *target area*, i.e. the
+set of nodes that should receive the notification. This is used for gathering
+statistics about the dissemination of the message.</p>
+<p>ref: G. Nardini, G. Stea, A. Virdis, "A fast and reliable broadcast service
+     for LTE-Advanced exploiting multihop device-to-device transmissions",
+     Future Internet, 2017, 9(4), 89</p>
+<img src="simu5g.apps.d2dMultihop.MultihopD2D-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="simu5g.apps.d2dMultihop.MultihopD2D.html" title="MultihopD2D" alt="MultihopD2D" coords="0,34,136,74">
+</map>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.apps.d2dMultihop.MultihopD2D-inheritance.svg"></object>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>localPort</td>
+      <td>int</td>
+      <td>3000</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>destPort</td>
+      <td>int</td>
+      <td>3000</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>destAddress</td>
+      <td>string</td>
+      <td>"0.0.0.0"</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>interfaceName</td>
+      <td>string</td>
+      <td>"cellular"</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>msgSize</td>
+      <td>int</td>
+      <td>40</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>maxBroadcastRadius</td>
+      <td>double</td>
+      <td>-1m</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>ttl</td>
+      <td>int</td>
+      <td>3</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>maxTransmissionDelay</td>
+      <td>double</td>
+      <td>0.01s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>selfishProbability</td>
+      <td>double</td>
+      <td>0.0</td>
+      <td>
+<p>probability that the app does not relay the received message</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>trickle</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>I</td>
+      <td>double</td>
+      <td>0.01s</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>k</td>
+      <td>int</td>
+      <td>3</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td>absPath(".interfaceTable")</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>tos</td>
+      <td>int</td>
+      <td>-1</td>
+      <td>
+<p>if not -1, set the Type Of Service (IPv4) / Traffic Class (IPv6) field of sent packets to this value</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=block/source</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>socketOut</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>socketIn</td>
+      <td>input</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopSentMsg</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopRcvdDupMsg</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopRcvdMsg</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopGeneratedMsg</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopTrickleSuppressedMsg</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopSentMsg</td>
+      <td>Number of sent/relayed packets</td>
+      <td>d2dMultihopSentMsg</td>
+      <td>sum, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopRcvdDupMsg</td>
+      <td>Number of received duplicate packets</td>
+      <td>d2dMultihopRcvdDupMsg</td>
+      <td>sum, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopRcvdMsg</td>
+      <td>Number of received packets</td>
+      <td>d2dMultihopRcvdMsg</td>
+      <td>sum, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopGeneratedMsg</td>
+      <td>Number of locally generated packets</td>
+      <td>d2dMultihopGeneratedMsg</td>
+      <td>sum, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>d2dMultihopTrickleSuppressedMsg</td>
+      <td>Number of suppressed packets by the Trickle suppression mechanism</td>
+      <td>d2dMultihopTrickleSuppressedMsg</td>
+      <td>sum, vector</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">// MultihopD2D
+//
+// This module implements an application for disseminating event's notificaitons,
+// using multihop D2D transmissions. New messages are generated upon the reception
+// of external events, signaled by the EventGenerator module. The application
+// sends the message to an IP multicast address, which is then mapped to D2D
+// multicast transmission mode. When the application receives a message, it can
+// relay it to the same IP multicast address, in order to extend the coverage
+// of the D2D transmission.
+// To avoid flooding, two mechanims can be used:
+// - specifying a time-to-live (TTL) for the message, which is decreased every time
+//   the message is relayed;
+// - specifying a target broadcast radius for the message: a node relays the message
+//   only if it is located within a configurable distance from the originator.
+//
+// Moreover, if Trickle suppression mechanism is enabled, the application avoids
+// to relay a message when more than k duplicates have already been received.
+//
+// Every message originated by a node is associated to a *target area*, i.e. the
+// set of nodes that should receive the notification. This is used for gathering
+// statistics about the dissemination of the message.
+//
+// ref: G. Nardini, G. Stea, A. Virdis, &quot;A fast and reliable broadcast service
+//      for LTE-Advanced exploiting multihop device-to-device transmissions&quot;,
+//      Future Internet, 2017, 9(4), 89
+//
+</span><span style="color: #800000; font-weight: bold; ">simple</span><span style="color: #000000; "> </span><span style="color: #000000; ">MultihopD2D</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">IApp</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">localPort</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">3000</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">destPort</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">3000</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">destAddress</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;0.0.0.0&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">interfaceName</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;cellular&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">msgSize</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">40</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">maxBroadcastRadius</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #000000; ">m</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(-</span><span style="color: #008000; ">1</span><span style="color: #000000; ">m</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">ttl</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">3</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">maxTransmissionDelay</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">01</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">selfishProbability</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">0</span><span style="color: #000000; ">);  </span><span style="color: #808080; font-style: italic; ">// probability that the app does not relay the received message
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//# Trickle suppression mechanism parameters
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">trickle</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">double</span><span style="color: #000000; "> </span><span style="color: #000000; ">I</span><span style="color: #000000; "> </span><span style="color: #000000; font-weight: bold; ">@unit</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;s&quot;</span><span style="color: #000000; ">) = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">.</span><span style="color: #008000; ">01</span><span style="color: #000000; ">s</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">k</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">3</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# Network Layer specs
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #000000; ">absPath</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;.interfaceTable&quot;</span><span style="color: #000000; ">));
+
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">tos</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(-</span><span style="color: #008000; ">1</span><span style="color: #000000; ">); </span><span style="color: #808080; font-style: italic; ">// if not -1, set the Type Of Service (IPv4) / Traffic Class (IPv6) field of sent packets to this value
+</span><span style="color: #000000; ">
+        </span><span style="color: #cccccc; font-style: italic; ">//# Statistics
+</span><span style="color: #000000; ">        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopGeneratedMsg</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopGeneratedMsg</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Number of locally generated packets&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;d2dMultihopGeneratedMsg&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">sum</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopSentMsg</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopSentMsg</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Number of sent/relayed packets&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;d2dMultihopSentMsg&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">sum</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopRcvdMsg</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopRcvdMsg</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Number of received packets&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;d2dMultihopRcvdMsg&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">sum</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopRcvdDupMsg</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopRcvdDupMsg</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Number of received duplicate packets&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;d2dMultihopRcvdDupMsg&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">sum</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; font-weight: bold; ">@signal</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopTrickleSuppressedMsg</span><span style="color: #000000; ">];
+        </span><span style="color: #000000; font-weight: bold; ">@statistic</span><span style="color: #000000; ">[</span><span style="color: #000000; ">d2dMultihopTrickleSuppressedMsg</span><span style="color: #000000; ">](</span><span style="color: #000000; ">title</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;Number of suppressed packets by the Trickle suppression mechanism&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">unit</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">source</span><span style="color: #000000; ">=</span><span style="color: #008000; ">&quot;d2dMultihopTrickleSuppressedMsg&quot;</span><span style="color: #000000; ">; </span><span style="color: #000000; ">record</span><span style="color: #000000; ">=</span><span style="color: #000000; ">sum</span><span style="color: #000000; ">,</span><span style="color: #000000; ">vector</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=block/source&quot;</span><span style="color: #000000; ">);
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">socketOut</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">socketIn</span><span style="color: #000000; ">;
+}
+</span></pre>
+File: <a href="src-apps-d2dMultihop-MultihopD2D.ned.html">src/apps/d2dMultihop/MultihopD2D.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,797 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>NRNicUe</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">NRNicUe</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_stack">simu5g.stack</a></p>
+<h2 class="comptitle" style="float: left;">NRNicUe</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00ff0040;">
+    <span class="mdl-chip__text">compound module</span>
+</span><div style="clear: both;"/>
+
+<p>UE with LTE+NR stack</p>
+<img src="simu5g.stack.NRNicUe-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html" title="PcapRecorder" alt="PcapRecorder" coords="-13,128,218,176">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.clock.contract.IClock.html" title="IClock" alt="IClock" coords="84,228,120,276">
+<area shape="rect" href="simu5g.stack.ip2nic.INetworkLayer2CellularNic.html" title="INetworkLayer2CellularNic" alt="INetworkLayer2CellularNic" coords="343,87,388,151">
+<area shape="rect" href="simu5g.stack.pdcp_rrc.LtePdcpRrc.html" title="LtePdcpRrc" alt="LtePdcpRrc" coords="336,161,393,225">
+<area shape="rect" href="simu5g.stack.rlc.LteRlc.html" title="LteRlc" alt="LteRlc" coords="344,246,388,310">
+<area shape="rect" href="simu5g.stack.mac.LteMac.html" title="LteMac" alt="LteMac" coords="345,334,389,398">
+<area shape="rect" href="simu5g.stack.phy.LtePhy.html" title="LtePhy" alt="LtePhy" coords="345,409,389,473">
+<area shape="rect" href="simu5g.stack.phy.ChannelModel.LteChannelModelInterface.html" title="LteChannelModelInterface" alt="LteChannelModelInterface" coords="10,409,195,473">
+<area shape="rect" href="simu5g.stack.packetFlowManager.PacketFlowManager.html" title="PacketFlowManager" alt="PacketFlowManager" coords="3,319,139,383">
+<area shape="rect" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html" title="LteDlFeedbackGenerator" alt="LteDlFeedbackGenerator" coords="24,78,81,126">
+<area shape="rect" href="simu5g.stack.rlc.LteRlc.html" title="LteRlc" alt="LteRlc" coords="448,246,492,310">
+<area shape="rect" href="simu5g.stack.mac.LteMac.html" title="LteMac" alt="LteMac" coords="447,334,492,398">
+<area shape="rect" href="simu5g.stack.phy.LtePhy.html" title="LtePhy" alt="LtePhy" coords="448,409,492,473">
+<area shape="rect" href="simu5g.stack.phy.ChannelModel.LteChannelModelInterface.html" title="LteChannelModelInterface" alt="LteChannelModelInterface" coords="124,409,344,473">
+<area shape="rect" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html" title="LteDlFeedbackGenerator" alt="LteDlFeedbackGenerator" coords="110,78,182,126">
+<area shape="rect" href="simu5g.stack.packetFlowManager.PacketFlowManager.html" title="PacketFlowManager" alt="PacketFlowManager" coords="126,319,273,383">
+</map>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.NRNicUe-usage.svg"></object>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.stack.NRNicUe-inheritance.svg"></object>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicUeD2D" href="simu5g.stack.LteNicUeD2D.html">LteNicUeD2D</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>D2D-capable User Equipment of LTE stack</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>displayStringTextFormat</td>
+      <td>string</td>
+      <td>"%a (%i)\n%m"</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>recordPcap</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>numPcapRecorders</td>
+      <td>int</td>
+      <td>recordPcap ? 1 : 0</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>isWireless</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>routingTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>LtePdcpRrcType</td>
+      <td>string</td>
+      <td>"NRPdcpRrcUe"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcUe" href="simu5g.stack.pdcp_rrc.LtePdcpRrcUe.html">LtePdcpRrcUe</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcEnb" href="simu5g.stack.pdcp_rrc.LtePdcpRrcEnb.html">LtePdcpRrcEnb</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcUeD2D" href="simu5g.stack.pdcp_rrc.LtePdcpRrcUeD2D.html">LtePdcpRrcUeD2D</a>", "<a title="simu5g.stack.pdcp_rrc.LtePdcpRrcEnbD2D" href="simu5g.stack.pdcp_rrc.LtePdcpRrcEnbD2D.html">LtePdcpRrcEnbD2D</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LteMacType</td>
+      <td>string</td>
+      <td>"LteMacUeD2D"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.mac.LteMacUe" href="simu5g.stack.mac.LteMacUe.html">LteMacUe</a>", "LteMacEnb(<a title="LteMacEnb" href="LteMacEnb.html">1</a>,<a title="simu5g.stack.mac.LteMacEnb" href="simu5g.stack.mac.LteMacEnb.html">2</a>)", "<a title="simu5g.stack.mac.LteMacUeD2D" href="simu5g.stack.mac.LteMacUeD2D.html">LteMacUeD2D</a>", "<a title="simu5g.stack.mac.LteMacEnbD2D" href="simu5g.stack.mac.LteMacEnbD2D.html">LteMacEnbD2D</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>PacketFlowManagerType</td>
+      <td>string</td>
+      <td>"PacketFlowManagerUe"</td>
+      <td>
+<p>One of: "<a title="simu5g.stack.packetFlowManager.PacketFlowManagerUe" href="simu5g.stack.packetFlowManager.PacketFlowManagerUe.html">PacketFlowManagerUe</a>", "<a title="simu5g.stack.packetFlowManager.PacketFlowManagerUe" href="simu5g.stack.packetFlowManager.PacketFlowManagerUe.html">PacketFlowManagerUe</a>"</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>hasRNISupport</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LtePhyType</td>
+      <td>string</td>
+      <td>"NRPhyUe"</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>nodeType</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>processingDelayIn</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>additional processing delay for incoming ip packets</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>processingDelayOut</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>additional processing delay for outgoing ip packets</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>LteChannelModelType</td>
+      <td>string</td>
+      <td>"LteRealisticChannelModel"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>d2dCapable</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>inherit the value from the parent module</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>dualConnectivityEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>numCarriers</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>address</td>
+      <td>string</td>
+      <td>"auto"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>d2dInitialMode</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>NRMacType</td>
+      <td>string</td>
+      <td>"NRMacUe"</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>NRPhyType</td>
+      <td>string</td>
+      <td>"NRPhyUe"</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>NRChannelModelType</td>
+      <td>string</td>
+      <td>"NRChannelModel_3GPP38_901"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>NRPacketFlowManagerType</td>
+      <td>string</td>
+      <td>"NRPacketFlowManagerUe"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>numNRCarriers</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>networkInterface</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>lifecycleSupport</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>::inet::NetworkInterface</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>bgb=694,443</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="inherited">
+      <td>EUTRAN_RRC_Sap</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>upperLayerIn</td>
+      <td>input</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>upperLayerOut</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="inherited">
+      <td>radioIn</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>to receive messages sent using sendDirect()</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>nrRadioIn</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>for NR support</p>
+</td>
+   </tr>
+   <tr class="inherited">
+      <td>x2 [ ]</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>optional x2 manager</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Signals</h3>
+<table class="signalstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="unit">Unit</th>
+   </tr>
+   <tr class="local">
+      <td>packetDropped</td>
+      <td>inet::Packet</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Statistics</h3>
+<table class="statisticstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="title">Title</th>
+      <th class="source">Source</th>
+      <th class="record">Record</th>
+      <th class="unit">Unit</th>
+      <th class="interpolationmode">Interpolation Mode</th>
+   </tr>
+   <tr class="local">
+      <td>packetDropInterfaceDown</td>
+      <td>packet drops: interface down</td>
+      <td>packetDropReasonIsInterfaceDown(packetDropped)</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+   <tr class="local">
+      <td>packetDropNoCarrier</td>
+      <td>packet drops: no carrier</td>
+      <td>packetDropReasonIsNoCarrier(packetDropped)</td>
+      <td>count, sum(packetBytes), vector(packetBytes)</td>
+      <td></td>
+      <td>none</td>
+   </tr>
+</table>
+<h3 class="subtitle">Unassigned submodule parameters</h3>
+<table class="deepparamstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.verbose</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>whether to log packets on the module output</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.pcapFile</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>the PCAP file to be written</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.fileFormat</td>
+      <td>string</td>
+      <td>"pcapng"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.snaplen</td>
+      <td>int</td>
+      <td>65535</td>
+      <td>
+<p>maximum number of bytes to record per packet</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpBadFrames</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enable dump of frames with hasBitError</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.sendingSignalNames</td>
+      <td>string</td>
+      <td>"packetSentToLower"</td>
+      <td>
+<p>space-separated list of outbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.receivingSignalNames</td>
+      <td>string</td>
+      <td>"packetReceivedFromLower"</td>
+      <td>
+<p>space-separated list of inbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpProtocols</td>
+      <td>string</td>
+      <td>"ethernetmac ppp ieee80211mac"</td>
+      <td>
+<p>space-separated list of protocol names as defined in the Protocol class</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.packetFilter</td>
+      <td>object</td>
+      <td>"*"</td>
+      <td>
+<p>which packets are considered, matches all packets by default</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.helpers</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>usable PcapRecorder::IHelper helpers for accept packettype and store/convert packet as specified linktype
+currently available: "inet::AckingMacToEthernetPcapRecorderHelper"</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.alwaysFlush</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>flush the pcapFile after each write to ensure that all packets are captured in case of a crash</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"rec: %n pks"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.pdcp_rrc.LtePdcpRrc" href="simu5g.stack.pdcp_rrc.LtePdcpRrc.html">pdcpRrc</a>.headerCompressedSize</td>
+      <td>int</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.LteRlcTm" href="simu5g.stack.rlc.LteRlcTm.html">tm</a>.queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+<p>RLC SDU queue size (0: unlimited)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.queueSize</td>
+      <td>int</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">rlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.mapAllLcidsToSingleBearer</td>
+      <td>bool</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMac" href="simu5g.stack.mac.LteMac.html">mac</a>.interfaceName</td>
+      <td>string</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.packetFlowManager.PacketFlowManager" href="simu5g.stack.packetFlowManager.PacketFlowManager.html">packetFlowManager</a>.pfmType</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.feedbackType</td>
+      <td>string</td>
+      <td>"ALLBANDS"</td>
+      <td>
+<p>can be ALLBANDS, PREFERRED, WIDEBAND</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.rbAllocationType</td>
+      <td>string</td>
+      <td>"localized"</td>
+      <td>
+<p>resource allocation type ("distributed" or "localized")</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.fbPeriod</td>
+      <td>int</td>
+      <td>6</td>
+      <td>
+<p>period for Periodic feedback in TTI</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.fbDelay</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+<p>time interval between sensing and transmission in TTI</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.usePeriodic</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>true if we want to use also periodic feedback</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.initialTxMode</td>
+      <td>string</td>
+      <td>"SINGLE_ANTENNA_PORT0"</td>
+      <td>
+<p>initial txMode (see LteCommon.h)
+    SINGLE_ANTENNA_PORT0,SINGLE_ANTENNA_PORT5,TRANSMIT_DIVERSITY,OL_SPATIAL_MULTIPLEXING,
+CL_SPATIAL_MULTIPLEXING,MULTI_USER,</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">dlFbGen</a>.feedbackGeneratorType</td>
+      <td>string</td>
+      <td>"IDEAL"</td>
+      <td>
+<p>Type of generator: ideal, real, das_aware
+ideal: feedback generator reports feedback for each txmode and for each rus
+real: feedback generator reports feedback only for the last txmode used but for each rus
+das_aware: feedback generator reports feedback only for the last txmode used and only for rus in Antenna set</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">nrRlc</a>.<a title="simu5g.stack.rlc.LteRlcTm" href="simu5g.stack.rlc.LteRlcTm.html">tm</a>.queueSize</td>
+      <td>int</td>
+      <td>2MiB</td>
+      <td>
+<p>RLC SDU queue size (0: unlimited)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">nrRlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.queueSize</td>
+      <td>int</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">nrRlc</a>.<a title="simu5g.stack.rlc.ILteRlcUm" href="simu5g.stack.rlc.ILteRlcUm.html">um</a>.mapAllLcidsToSingleBearer</td>
+      <td>bool</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.mac.LteMac" href="simu5g.stack.mac.LteMac.html">nrMac</a>.interfaceName</td>
+      <td>string</td>
+      <td></td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.feedbackType</td>
+      <td>string</td>
+      <td>"ALLBANDS"</td>
+      <td>
+<p>can be ALLBANDS, PREFERRED, WIDEBAND</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.rbAllocationType</td>
+      <td>string</td>
+      <td>"localized"</td>
+      <td>
+<p>resource allocation type ("distributed" or "localized")</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.fbPeriod</td>
+      <td>int</td>
+      <td>6</td>
+      <td>
+<p>period for Periodic feedback in TTI</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.fbDelay</td>
+      <td>int</td>
+      <td>1</td>
+      <td>
+<p>time interval between sensing and transmission in TTI</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.usePeriodic</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>true if we want to use also periodic feedback</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.initialTxMode</td>
+      <td>string</td>
+      <td>"SINGLE_ANTENNA_PORT0"</td>
+      <td>
+<p>initial txMode (see LteCommon.h)
+    SINGLE_ANTENNA_PORT0,SINGLE_ANTENNA_PORT5,TRANSMIT_DIVERSITY,OL_SPATIAL_MULTIPLEXING,
+CL_SPATIAL_MULTIPLEXING,MULTI_USER,</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.phy.feedback.LteDlFeedbackGenerator" href="simu5g.stack.phy.feedback.LteDlFeedbackGenerator.html">nrDlFbGen</a>.feedbackGeneratorType</td>
+      <td>string</td>
+      <td>"IDEAL"</td>
+      <td>
+<p>Type of generator: ideal, real, das_aware
+ideal: feedback generator reports feedback for each txmode and for each rus
+real: feedback generator reports feedback only for the last txmode used but for each rus
+das_aware: feedback generator reports feedback only for the last txmode used and only for rus in Antenna set</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.packetFlowManager.PacketFlowManager" href="simu5g.stack.packetFlowManager.PacketFlowManager.html">nrPacketFlowManager</a>.pfmType</td>
+      <td>string</td>
+      <td></td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// UE with LTE+NR stack
+//
+</span><span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">NRNicUe</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteNicUeD2D</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">NRMacType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRMacUe&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">NRPhyType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRPhyUe&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">NRChannelModelType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRChannelModel_3GPP38_901&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; ">PacketFlowManagerType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;PacketFlowManagerUe&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">NRPacketFlowManagerType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRPacketFlowManagerUe&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">numNRCarriers</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">1</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000000; ">LtePdcpRrcType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRPdcpRrcUe&quot;</span><span style="color: #000000; ">);
+        </span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;NRPhyUe&quot;</span><span style="color: #000000; ">);	        </span><span style="color: #808080; font-style: italic; ">// TODO fix this
+</span><span style="color: #000000; ">        											</span><span style="color: #808080; font-style: italic; ">// LtePhy is of type NRPhyUe so that it is
+</span><span style="color: #000000; ">        											</span><span style="color: #808080; font-style: italic; ">// be aware of the existing of the second
+</span><span style="color: #000000; ">        											</span><span style="color: #808080; font-style: italic; ">// PHY layer (needed at handover)
+</span><span style="color: #000000; ">
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;bgb=694,443&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+        </span><span style="color: #808080; font-style: italic; ">// RLC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">: </span><span style="color: #000000; ">LteRlc</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=466,226&quot;</span><span style="color: #000000; ">);
+            </span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">d2dCapable</span><span style="color: #000000; ">;
+        }
+        </span><span style="color: #808080; font-style: italic; ">// MAC Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrMac</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">NRMacType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteMac</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; ">;
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=466,314&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// PHY Layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrPhy</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">NRPhyType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LtePhy</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=466,389&quot;</span><span style="color: #000000; ">);
+            </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #000000; ">LtePhyType</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// NR Channel Model
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrChannelModel</span><span style="color: #000000; ">[</span><span style="color: #000000; ">numNRCarriers</span><span style="color: #000000; ">]: &lt;</span><span style="color: #000000; ">NRChannelModelType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">LteChannelModelInterface</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=232,389&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// Feedback generator submodule
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrDlFbGen</span><span style="color: #000000; ">: </span><span style="color: #000000; ">LteDlFeedbackGenerator</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=144,50;is=s&quot;</span><span style="color: #000000; ">);
+        }
+ 		</span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Modules used to take trace of PDCP pkt flow
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrPacketFlowManager</span><span style="color: #000000; ">: &lt;</span><span style="color: #000000; ">NRPacketFlowManagerType</span><span style="color: #000000; ">&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">PacketFlowManager</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasRNISupport</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=197,299&quot;</span><span style="color: #000000; ">);
+        }
+
+    </span><span style="color: #800000; font-weight: bold; ">connections</span><span style="color: #000000; ">:
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# PDCP &lt;-&gt; RLC
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">UM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">UM_Sap</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">AM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">AM_Sap</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">pdcpRrc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">TM_Sap</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">TM_Sap</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# RLC &lt;-&gt; MAC
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">RLC_to_MAC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrMac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">RLC_to_MAC</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">nrRlc</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_RLC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrMac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_RLC</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Connections from LTE Stack to radio interface
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrMac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">MAC_to_PHY</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrPhy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperGateIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">nrMac</span><span style="color: #000000; ">.</span><span style="color: #000000; ">PHY_to_MAC</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrPhy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperGateOut</span><span style="color: #000000; ">;
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# external: lower connection
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nrRadioIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nrPhy</span><span style="color: #000000; ">.</span><span style="color: #000000; ">radioIn</span><span style="color: #000000; ">;
+}
+</span></pre>
+File: <a href="src-stack-NRNicUe.ned.html">src/stack/NRNicUe.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,658 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>BackgroundCell</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">BackgroundCell</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_nodes_backgroundCell">simu5g.nodes.backgroundCell</a></p>
+<h2 class="comptitle" style="float: left;">BackgroundCell</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00ff0040;">
+    <span class="mdl-chip__text">compound module</span>
+</span><div style="clear: both;"/>
+
+<p><a title="simu5g.nodes.backgroundCell.BackgroundCell" href="simu5g.nodes.backgroundCell.BackgroundCell.html">BackgroundCell</a> Module</p>
+<p>This background cell implements only one carrier.
+If you want to simulate multiple carriers, deploy multiple background cells in the same position
+and change carrierFrequency parameter</p>
+<img src="simu5g.nodes.backgroundCell.BackgroundCell-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html" title="StationaryMobility" alt="StationaryMobility" coords="93,73,150,121">
+<area shape="rect" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html" title="BackgroundCellChannelModel" alt="BackgroundCellChannelModel" coords="63,153,179,201">
+<area shape="rect" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html" title="BackgroundScheduler" alt="BackgroundScheduler" coords="225,65,310,129">
+<area shape="rect" href="simu5g.stack.backgroundTrafficGenerator.BackgroundTrafficGenerator.html" title="BackgroundTrafficGenerator" alt="BackgroundTrafficGenerator" coords="354,65,481,129">
+</map>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.nodes.backgroundCell.BackgroundCell-usage.svg"></object>
+<h3 class="subtitle">Used in</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.Disaster_D2D" href="simu5g.simulations.NR.networks.Disaster_D2D.html">Disaster_D2D</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.extclientserver_bgTraffic.ExtClientServer_bgCells" href="simu5g.emulation.extclientserver_bgTraffic.ExtClientServer_bgCells.html">ExtClientServer_bgCells</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.emulation.extclientserver_bgTraffic.ExtClientServer_bgCells" href="simu5g.emulation.extclientserver_bgTraffic.ExtClientServer_bgCells.html">ExtClientServer_bgCells</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.MultiCell_Standalone" href="simu5g.simulations.NR.networks.MultiCell_Standalone.html">MultiCell_Standalone</a></td>
+      <td><i>network</i></td>
+      <td>
+<p>MultiCell_standalone</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.MultiCell_withSecondaryGnb" href="simu5g.simulations.NR.networks.MultiCell_withSecondaryGnb.html">MultiCell_withSecondaryGnb</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.networks.MultiCell_withSecondaryGnb" href="simu5g.simulations.NR.networks.MultiCell_withSecondaryGnb.html">MultiCell_withSecondaryGnb</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay" href="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay.html">MultiMecHost_delay</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.Realistic_Disaster_D2D" href="simu5g.simulations.NR.networks.Realistic_Disaster_D2D.html">Realistic_Disaster_D2D</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.SingleCell_Standalone" href="simu5g.simulations.NR.networks.SingleCell_Standalone.html">SingleCell_Standalone</a></td>
+      <td><i>network</i></td>
+      <td>
+<p>SingleCell_standalone</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.SingleCell_Standalone_D2D" href="simu5g.simulations.NR.networks.SingleCell_Standalone_D2D.html">SingleCell_Standalone_D2D</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.networks.SingleCell_withSecondaryGnb" href="simu5g.simulations.NR.networks.SingleCell_withSecondaryGnb.html">SingleCell_withSecondaryGnb</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.networks.SingleCell_withSecondaryGnb" href="simu5g.simulations.NR.networks.SingleCell_withSecondaryGnb.html">SingleCell_withSecondaryGnb</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>bgTrafficManagerType</td>
+      <td>string</td>
+      <td>"BackgroundCellTrafficManager"</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=device/antennatower;bgb=430,163</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Unassigned submodule parameters</h3>
+<table class="deepparamstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.subjectModule</td>
+      <td>string</td>
+      <td>"^"</td>
+      <td>
+<p>module path which determines the subject module, the motion of which this mobility model describes, the default value is the parent module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.coordinateSystemModule</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>module path of the geographic coordinate system module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"p: %p\nv: %v"</td>
+      <td>
+<p>format string for the mobility module's display string text</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.updateDisplayString</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enables continuous update of the subject module's position via modifying its display string</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMinX</td>
+      <td>double</td>
+      <td>-inf m</td>
+      <td>
+<p>min x position of the constraint area, unconstrained by default (negative infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMinY</td>
+      <td>double</td>
+      <td>-inf m</td>
+      <td>
+<p>min y position of the constraint area, unconstrained by default (negative infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMinZ</td>
+      <td>double</td>
+      <td>-inf m</td>
+      <td>
+<p>min z position of the constraint area, unconstrained by default (negative infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMaxX</td>
+      <td>double</td>
+      <td>inf m</td>
+      <td>
+<p>max x position of the constraint area, unconstrained by default (positive infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMaxY</td>
+      <td>double</td>
+      <td>inf m</td>
+      <td>
+<p>max y position of the constraint area, unconstrained by default (positive infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.constraintAreaMaxZ</td>
+      <td>double</td>
+      <td>inf m</td>
+      <td>
+<p>max z position of the constraint area, unconstrained by default (positive infinity)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialX</td>
+      <td>double</td>
+      <td>uniform(this.constraintAreaMinX, this.constraintAreaMaxX)</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialY</td>
+      <td>double</td>
+      <td>uniform(this.constraintAreaMinY, this.constraintAreaMaxY)</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialZ</td>
+      <td>double</td>
+      <td>nanToZero(uniform(this.constraintAreaMinZ, this.constraintAreaMaxZ))</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialLatitude</td>
+      <td>double</td>
+      <td>nan deg</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialLongitude</td>
+      <td>double</td>
+      <td>nan deg</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialAltitude</td>
+      <td>double</td>
+      <td>0m</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialHeading</td>
+      <td>double</td>
+      <td>0deg</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialElevation</td>
+      <td>double</td>
+      <td>0deg</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initialBank</td>
+      <td>double</td>
+      <td>0deg</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.initFromDisplayString</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enables one time initialization from the subject module's display string</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.mobility.static.StationaryMobility" href="../../../inet4.4/doc/neddoc/inet.mobility.static.StationaryMobility.html">mobility</a>.updateFromDisplayString</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enables continuous update from the subject module's display string for dragging and rotating it</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.shadowing</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>Enable/disable shadowing</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.scenario</td>
+      <td>string</td>
+      <td>"URBAN_MACROCELL"</td>
+      <td>
+<p>Pathloss scenario from ITU --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.nodeb_height</td>
+      <td>double</td>
+      <td>25</td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> height --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.building_height</td>
+      <td>double</td>
+      <td>20</td>
+      <td>
+<p>Building height --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.inside_building</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>determines if the UE is inside a building</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.street_wide</td>
+      <td>double</td>
+      <td>20</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.ue_height</td>
+      <td>double</td>
+      <td>1.5</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.tolerateMaxDistViolation</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.correlation_distance</td>
+      <td>double</td>
+      <td>50</td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.antennaGainUe</td>
+      <td>double</td>
+      <td>0</td>
+      <td>
+<p>Antenna Gain of UE --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.antennGainEnB</td>
+      <td>double</td>
+      <td>18</td>
+      <td>
+<p>Antenna Gain of <a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.antennGainMicro</td>
+      <td>double</td>
+      <td>5</td>
+      <td>
+<p>Antenna Gain of Micro node --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.thermalNoise</td>
+      <td>double</td>
+      <td>-104.5</td>
+      <td>
+<p>Thermal Noise for 10 MHz of Bandwidth --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.ue_noise_figure</td>
+      <td>double</td>
+      <td>7</td>
+      <td>
+<p><a title="simu5g.nodes.Ue" href="simu5g.nodes.Ue.html">Ue</a> noise figure --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.bs_noise_figure</td>
+      <td>double</td>
+      <td>5</td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> noise figure --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.cable_loss</td>
+      <td>double</td>
+      <td>2</td>
+      <td>
+<p>Cable Loss --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.dynamic_los</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>If true enable the possibility to switch dinamically the LOS/NLOS pathloss computation --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.fixed_los</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>If dynamic-los is false this parameter, if true, compute LOS pathloss otherwise compute NLOS pathloss --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.fading</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>Enable/disable fading --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.fading_type</td>
+      <td>string</td>
+      <td>"JAKES"</td>
+      <td>
+<p>Fading type (JAKES or RAYGHLEY) --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.fading_paths</td>
+      <td>int</td>
+      <td>6</td>
+      <td>
+<p>If jakes fading this parameter specify the number of path (tap channel) --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.delay_rms</td>
+      <td>double</td>
+      <td>363e-9</td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.bgCell_interference</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>if true, enables the inter-cell interference computation for UL and DL connections from background cells --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.downlink_interference</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>if true, enables the inter-cell interference computation for DL connections --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundCellChannelModel" href="simu5g.nodes.backgroundCell.BackgroundCellChannelModel.html">bgChannelModel</a>.uplink_interference</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>if true, enables the interference computation for UL connections --&gt;</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.txPower</td>
+      <td>double</td>
+      <td>46dBm</td>
+      <td>
+<p>transmission power</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.txDirection</td>
+      <td>string</td>
+      <td>"OMNI"</td>
+      <td>
+<p>transmission direction</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.txAngle</td>
+      <td>double</td>
+      <td>0deg</td>
+      <td>
+<p>transmission angle</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.isNr</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>flag to indicate whether this is a NR base station</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.numerologyIndex</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+<p>operating carrier</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.carrierFrequency</td>
+      <td>double</td>
+      <td>2GHz</td>
+      <td>
+<p>operating carrier</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.backgroundCell.BackgroundScheduler" href="simu5g.nodes.backgroundCell.BackgroundScheduler.html">bgScheduler</a>.numBands</td>
+      <td>int</td>
+      <td>6</td>
+      <td>
+<p>carrier bandwidth</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #808080; font-style: italic; ">//
+// BackgroundCell Module
+//
+// This background cell implements only one carrier.
+// If you want to simulate multiple carriers, deploy multiple background cells in the same position
+// and change carrierFrequency parameter
+</span><span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">BackgroundCell</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=device/antennatower;bgb=430,163&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">bgTrafficManagerType</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;BackgroundCellTrafficManager&quot;</span><span style="color: #000000; ">);
+
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+        </span><span style="color: #808080; font-style: italic; ">// mobility module for the background base station
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">mobility</span><span style="color: #000000; ">: </span><span style="color: #000000; ">StationaryMobility</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=100,38;is=s&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// channel model for the background cell
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">bgChannelModel</span><span style="color: #000000; ">: </span><span style="color: #000000; ">BackgroundCellChannelModel</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=100,105;is=s&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// perform the scheduling for the BackgroundCell
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">bgScheduler</span><span style="color: #000000; ">: </span><span style="color: #000000; ">BackgroundScheduler</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=222,38,row&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// traffic generator for the background UEs within the BackgroundCell
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">bgTrafficGenerator</span><span style="color: #000000; ">: </span><span style="color: #000000; ">BackgroundTrafficGenerator</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=347,38,row&quot;</span><span style="color: #000000; ">);
+            </span><span style="color: #000000; ">bgTrafficManagerType</span><span style="color: #000000; "> = </span><span style="color: #000000; ">parent</span><span style="color: #000000; ">.</span><span style="color: #000000; ">bgTrafficManagerType</span><span style="color: #000000; ">;
+        }
+}
+
+
+</span></pre>
+File: <a href="src-nodes-backgroundCell-BackgroundCell.ned.html">src/nodes/backgroundCell/BackgroundCell.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

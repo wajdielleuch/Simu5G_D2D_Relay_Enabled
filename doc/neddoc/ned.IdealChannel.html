@@ -1,0 +1,259 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>IdealChannel</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">IdealChannel</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#ned">ned</a></p>
+<h2 class="comptitle" style="float: left;">IdealChannel</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #ffca0080;">
+    <span class="mdl-chip__text">channel</span>
+</span><div style="clear: both;"/>
+<p>(no description)</p>
+<h3 class="subtitle">Used in compound modules</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> Module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicBase" href="simu5g.stack.LteNicBase.html">LteNicBase</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Base module for the LTE Stack.</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.LteNicEnb" href="simu5g.stack.LteNicEnb.html">LteNicEnb</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.nodes.eNodeB" href="simu5g.nodes.eNodeB.html">eNodeB</a> of LTE stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.rlc.LteRlc" href="simu5g.stack.rlc.LteRlc.html">LteRlc</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Compound module for the RLC layer of LTE Stack.</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.x2.LteX2App" href="simu5g.x2.LteX2App.html">LteX2App</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p><a title="simu5g.x2.LteX2App" href="simu5g.x2.LteX2App.html">LteX2App</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.MECPlatform.MECPlatform" href="simu5g.nodes.mec.MECPlatform.MECPlatform.html">MECPlatform</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>MEC platform compuond module representing the MEC platform entity
+of the ETSI MEC architecture described in ETSI GS MEC 003</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.stack.NRNicUe" href="simu5g.stack.NRNicUe.html">NRNicUe</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>UE with LTE+NR stack</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.NR.NRUe" href="simu5g.nodes.NR.NRUe.html">NRUe</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>User Equipment Module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.PgwStandard" href="simu5g.nodes.PgwStandard.html">PgwStandard</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Implements a simplified EPC PDN Gateway (P-GW)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMP" href="simu5g.nodes.mec.UALCMP.UALCMP.html">UALCMP</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.Ue" href="simu5g.nodes.Ue.html">Ue</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>User Equipment Module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.Upf" href="simu5g.nodes.Upf.html">Upf</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+<p>Implements a simple model of the 5GC UPF</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.VirtualisationInfrastructure.VirtualisationInfrastructure" href="simu5g.nodes.mec.VirtualisationInfrastructure.VirtualisationInfrastructure.html">VirtualisationInfrastructure</a></td>
+      <td><i>compound&nbsp;module</i></td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Used in</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extMecApp.ExtMecAppExample" href="simu5g.emulation.mec.extMecApp.ExtMecAppExample.html">ExtMecAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extUeApp.ExtUeAppExample" href="simu5g.emulation.mec.extUeApp.ExtUeAppExample.html">ExtUeAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extUeAppMecApp.ExtUeAppMecAppExample" href="simu5g.emulation.mec.extUeAppMecApp.ExtUeAppMecAppExample.html">ExtUeAppMecAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay" href="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay.html">MultiMecHost_delay</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.rnisTest.RnisTest" href="simu5g.simulations.NR.mec.rnisTest.RnisTest.html">RnisTest</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.singleMecHost.singleMecHost" href="simu5g.simulations.NR.mec.singleMecHost.singleMecHost.html">singleMecHost</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>class</td>
+      <td>cIdealChannel</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #800000; font-weight: bold; ">channel</span><span style="color: #000000; "> </span><span style="color: #000000; ">IdealChannel</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000000; font-weight: bold; ">@class</span><span style="color: #000000; ">(</span><span style="color: #000000; ">cIdealChannel</span><span style="color: #000000; ">);
+}
+
+</span></pre>
+File: Built-in type
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

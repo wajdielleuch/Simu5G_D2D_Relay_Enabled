@@ -1,0 +1,227 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>HttpBaseMessage</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">HttpBaseMessage</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Namespace <code>default</code></p>
+<h2 class="comptitle" style="float: left;">HttpBaseMessage</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #dedede;">
+    <span class="mdl-chip__text">class</span>
+</span><div style="clear: both;"/>
+<p>(no description)</p>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="HttpBaseMessage-usage.svg"></object>
+<h3 class="subtitle">Inheritance diagram</h3>
+<p>The following diagram shows inheritance relationships for this type.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="HttpBaseMessage-inheritance.svg"></object>
+<h3 class="subtitle">Extends</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet::FieldsChunk" href="../../../inet4.4/doc/neddoc/inet-FieldsChunk.html">FieldsChunk</a></td>
+      <td><i>class</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+</table>
+<h3 class="subtitle">Known subclasses</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a href="HttpRequestMessage_m.html">HttpRequestMessage_m</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>Message class for HTTP requests</p>
+</td>
+   </tr>
+   <tr>
+      <td><a href="HttpResponseMessage_m.html">HttpResponseMessage_m</a></td>
+      <td><i>class</i></td>
+      <td>
+<p>Message class for HTTP replies</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Fields</h3>
+<table class="fieldstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>sockId</td>
+      <td>int</td>
+      <td>
+<p>socket Id used to retrieve the tcp socket objects from the map</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>state</td>
+      <td><a href="HttpRequestState.html">HttpRequestState</a></td>
+      <td>
+<p>used to respond with the correct HTTP response</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>isReceivingMsg</td>
+      <td>bool</td>
+      <td>
+<p>flag used for HTTP msgs within more TCP segments</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>type</td>
+      <td><a href="HttpMsgType.html">HttpMsgType</a></td>
+      <td>
+<p>REQUEST or RESPONSE or UNKNOWN</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>body</td>
+      <td>string</td>
+      <td>
+<p>body of the HTTp message if present</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>httpProtocol</td>
+      <td>string</td>
+      <td>
+<p>http protocol, defaul HTTP/1.1</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>contentLength</td>
+      <td>int</td>
+      <td>
+<p>Content-Length header</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>remainingDataToRecv</td>
+      <td>int</td>
+      <td>
+<p>Counter for HTTP msg within more TCP segments</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>contentType</td>
+      <td>string</td>
+      <td>
+<p>Content-Type header</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>connection</td>
+      <td>string</td>
+      <td>
+<p>Connection  header</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>arrivalTime</td>
+      <td>simtime_t</td>
+      <td>
+<p>Point in time when the messagge arrives (used by the Service to calculate response time)</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #800000; font-weight: bold; ">class</span><span style="color: #000000; "> </span><span style="color: #000000; ">HttpBaseMessage</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">extends</span><span style="color: #000000; "> </span><span style="color: #000000; ">inet</span><span style="color: #000000; ">::</span><span style="color: #000000; ">FieldsChunk</span><span style="color: #000000; ">
+{
+    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">sockId</span><span style="color: #000000; ">;								 </span><span style="color: #808080; font-style: italic; ">// socket Id used to retrieve the tcp socket objects from the map
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">HttpRequestState</span><span style="color: #000000; "> </span><span style="color: #000000; ">state</span><span style="color: #000000; ">;					 </span><span style="color: #808080; font-style: italic; ">// used to respond with the correct HTTP response
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">isReceivingMsg</span><span style="color: #000000; ">;					 </span><span style="color: #808080; font-style: italic; ">// flag used for HTTP msgs within more TCP segments
+</span><span style="color: #000000; ">    </span><span style="color: #000000; ">HttpMsgType</span><span style="color: #000000; "> </span><span style="color: #000000; ">type</span><span style="color: #000000; ">;				         </span><span style="color: #808080; font-style: italic; ">// REQUEST or RESPONSE or UNKNOWN
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">body</span><span style="color: #000000; ">; 							 </span><span style="color: #808080; font-style: italic; ">// body of the HTTp message if present
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">httpProtocol</span><span style="color: #000000; "> = </span><span style="color: #008000; ">&quot;HTTP/1.1&quot;</span><span style="color: #000000; ">;		 </span><span style="color: #808080; font-style: italic; ">// http protocol, defaul HTTP/1.1
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">contentLength</span><span style="color: #000000; ">;						 </span><span style="color: #808080; font-style: italic; ">// Content-Length header
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">remainingDataToRecv</span><span style="color: #000000; ">;				 </span><span style="color: #808080; font-style: italic; ">// Counter for HTTP msg within more TCP segments
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">contentType</span><span style="color: #000000; "> = </span><span style="color: #008000; ">&quot;application/json&quot;</span><span style="color: #000000; ">; </span><span style="color: #808080; font-style: italic; ">// Content-Type header 
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">connection</span><span style="color: #000000; "> = </span><span style="color: #008000; ">&quot;keep-alive&quot;</span><span style="color: #000000; ">;		 </span><span style="color: #808080; font-style: italic; ">// Connection  header
+</span><span style="color: #000000; ">    </span><span style="color: #000080; font-weight: bold; ">simtime_t</span><span style="color: #000000; "> </span><span style="color: #000000; ">arrivalTime</span><span style="color: #000000; "> = </span><span style="color: #008000; ">0</span><span style="color: #000000; ">;					 </span><span style="color: #808080; font-style: italic; ">//  Point in time when the messagge arrives (used by the Service to calculate response time)
+</span><span style="color: #000000; ">}
+
+
+</span></pre>
+File: <a href="src-nodes-mec-MECPlatform-MECServices-packets-HttpMessages.msg.html">src/nodes/mec/MECPlatform/MECServices/packets/HttpMessages.msg</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

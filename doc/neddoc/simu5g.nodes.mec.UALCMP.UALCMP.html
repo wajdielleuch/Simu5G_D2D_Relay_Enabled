@@ -1,0 +1,898 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="OMNeT++ NED doc generator"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
+<link rel="stylesheet" href="material-icons.css">
+<link rel="stylesheet" href="material.blue-light_blue.min.css">
+<link rel="stylesheet" href="style.css" type="text/css" />
+
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<title>UALCMP</title>
+</head>
+<body>
+
+<div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
+  <header class="mdl-layout__header">
+    <div id="top" class="mdl-layout__header-row">
+      <span class="mdl-layout-title">UALCMP</span>
+      <div class="mdl-layout-spacer"></div>
+<!--
+      <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
+        <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
+          <i class="material-icons">search</i>
+        </label>
+        <div class="mdl-textfield__expandable-holder">
+          <input class="mdl-textfield__input" type="text" id="search" />
+          <label class="mdl-textfield__label" for="search">Enter your query...</label>
+        </div>
+      </div>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+        <i class="material-icons">code</i>
+      </button>
+      <button class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon" id="hdrbtn">
+        <i class="material-icons">more_vert</i>
+      </button>
+      <ul class="mdl-menu mdl-js-menu mdl-js-ripple-effect mdl-menu--bottom-right" for="hdrbtn">
+        <li class="mdl-menu__item">OMNeT++ Website</li>
+      </ul>
+-->
+    </div>
+  </header>
+
+  <div class="drawer mdl-layout__drawer">
+    <nav id="side-nav" class="mdl-navigation">
+      <div id="nav-tree">
+        <div id="nav-tree-contents">
+          <div id="nav-sync" class="sync"></div>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script type="text/javascript">
+  $(document).ready(function(){initNavTree(location.pathname.split("/").slice(-1).toString(),'');});
+  </script>
+
+  <main class="mdl-layout__content">
+    <div id="doc-content">
+
+    <p>Package: <a class="reference-ned" href="packages.html#simu5g_nodes_mec_UALCMP">simu5g.nodes.mec.UALCMP</a></p>
+<h2 class="comptitle" style="float: left;">UALCMP</h2>
+<span class="mdl-chip" style="float: right; margin-top: 6pt; background-color: #00ff0040;">
+    <span class="mdl-chip__text">compound module</span>
+</span><div style="clear: both;"/>
+<p>(no description)</p>
+<img src="simu5g.nodes.mec.UALCMP.UALCMP-type.svg" ismap="yes" usemap="#type-diagram"/><map name="type-diagram">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.networklayer.common.InterfaceTable.html" title="InterfaceTable" alt="InterfaceTable" coords="-1,81,94,129">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html" title="PppInterface" alt="PppInterface" coords="303,384,347,448">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.linklayer.contract.IEthernetInterface.html" title="IEthernetInterface" alt="IEthernetInterface" coords="370,384,557,448">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.networklayer.contract.INetworkLayer.html" title="INetworkLayer" alt="INetworkLayer" coords="283,287,334,351">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.networklayer.contract.INetworkLayer.html" title="INetworkLayer" alt="INetworkLayer" coords="454,289,505,353">
+<area shape="rect" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html" title="UALCMPApp" alt="UALCMPApp" coords="357,73,436,137">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html" title="Udp" alt="Udp" coords="311,175,355,239">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html" title="Tcp" alt="Tcp" coords="432,175,476,239">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html" title="MessageDispatcher" alt="MessageDispatcher" coords="182,143,617,170">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html" title="MessageDispatcher" alt="MessageDispatcher" coords="182,251,617,278">
+<area shape="rect" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html" title="MessageDispatcher" alt="MessageDispatcher" coords="182,359,617,386">
+</map>
+<h3 class="subtitle">Usage diagram</h3>
+<p>The following diagram shows usage relationships between types.
+Unresolved types are missing from the diagram.</p>
+<object type="image/svg+xml" data="simu5g.nodes.mec.UALCMP.UALCMP-usage.svg"></object>
+<h3 class="subtitle">Used in</h3>
+<table class="typestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extMecApp.ExtMecAppExample" href="simu5g.emulation.mec.extMecApp.ExtMecAppExample.html">ExtMecAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extUeApp.ExtUeAppExample" href="simu5g.emulation.mec.extUeApp.ExtUeAppExample.html">ExtUeAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.emulation.mec.extUeAppMecApp.ExtUeAppMecAppExample" href="simu5g.emulation.mec.extUeAppMecApp.ExtUeAppMecAppExample.html">ExtUeAppMecAppExample</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay" href="simu5g.simulations.NR.mec.requestResponseApp.MultiMecHost_delay.html">MultiMecHost_delay</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost" href="simu5g.simulations.NR.mec.multiMecHost.MultiMecHost.html">MultiMecHost</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.mec.multiOperator.MultiOperator" href="simu5g.simulations.NR.mec.multiOperator.MultiOperator.html">MultiOperator</a></p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.rnisTest.RnisTest" href="simu5g.simulations.NR.mec.rnisTest.RnisTest.html">RnisTest</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.mec.singleMecHost.singleMecHost" href="simu5g.simulations.NR.mec.singleMecHost.singleMecHost.html">singleMecHost</a></td>
+      <td><i>network</i></td>
+      <td><i>(no description)</i></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></td>
+      <td><i>network</i></td>
+      <td>
+<p><a title="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork" href="simu5g.simulations.NR.videostreaming_dataset_generator.UrbanNetwork.html">UrbanNetwork</a></p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Parameters</h3>
+<table class="paramstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>nodeType</td>
+      <td>string</td>
+      <td>"MECOrchestrator"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>gateway</td>
+      <td>string</td>
+      <td>"upf"</td>
+      <td>
+</td>
+   </tr>
+   <tr class="local">
+      <td>mecOrchestratorHostname</td>
+      <td>string</td>
+      <td>"mecOrchestrator"</td>
+      <td>
+<p>hostname of the reference orchestrator</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>hasIpv4</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>hasIpv6</td>
+      <td>bool</td>
+      <td>false</td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>numExtEthInterfaces</td>
+      <td>int</td>
+      <td>0</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Properties</h3>
+<table class="propertiestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="value">Value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td>networkNode</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>display</td>
+      <td>i=device/mainframe;bgb=1006.50995,692.76</td>
+      <td>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Gates</h3>
+<table class="gatestable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Direction</th>
+      <th class="gatesize">Size</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr class="local">
+      <td>ppp [ ]</td>
+      <td>inout</td>
+      <td></td>
+      <td>
+<p>to external networks (internet)</p>
+</td>
+   </tr>
+   <tr class="local">
+      <td>toMecOrchestrator</td>
+      <td>output</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr class="local">
+      <td>fromMecOrchestrator</td>
+      <td>input</td>
+      <td></td>
+      <td>
+<p>connection to the ME App output gate</p>
+</td>
+   </tr>
+</table>
+<h3 class="subtitle">Unassigned submodule parameters</h3>
+<table class="deepparamstable">
+   <tr>
+      <th class="name">Name</th>
+      <th class="type">Type</th>
+      <th class="defaultvalue">Default value</th>
+      <th class="description">Description</th>
+   </tr>
+   <tr>
+      <td><a title="inet.networklayer.common.InterfaceTable" href="../../../inet4.4/doc/neddoc/inet.networklayer.common.InterfaceTable.html">interfaceTable</a>.displayAddresses</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>whether to display IP addresses on links</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.verbose</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>whether to log packets on the module output</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.pcapFile</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>the PCAP file to be written</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.fileFormat</td>
+      <td>string</td>
+      <td>"pcapng"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.snaplen</td>
+      <td>int</td>
+      <td>65535</td>
+      <td>
+<p>maximum number of bytes to record per packet</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpBadFrames</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>enable dump of frames with hasBitError</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.sendingSignalNames</td>
+      <td>string</td>
+      <td>"packetSentToLower"</td>
+      <td>
+<p>space-separated list of outbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.receivingSignalNames</td>
+      <td>string</td>
+      <td>"packetReceivedFromLower"</td>
+      <td>
+<p>space-separated list of inbound packet signals to subscribe to</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.dumpProtocols</td>
+      <td>string</td>
+      <td>"ethernetmac ppp ieee80211mac"</td>
+      <td>
+<p>space-separated list of protocol names as defined in the Protocol class</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.packetFilter</td>
+      <td>object</td>
+      <td>"*"</td>
+      <td>
+<p>which packets are considered, matches all packets by default</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.helpers</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>usable PcapRecorder::IHelper helpers for accept packettype and store/convert packet as specified linktype
+currently available: "inet::AckingMacToEthernetPcapRecorderHelper"</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.alwaysFlush</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>flush the pcapFile after each write to ensure that all packets are captured in case of a crash</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.common.packet.recorder.PcapRecorder" href="../../../inet4.4/doc/neddoc/inet.common.packet.recorder.PcapRecorder.html">pcapRecorder</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"rec: %n pks"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td>
+<p>The path to the InterfaceTable module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"rate: %b\nsent: %s, rcvd: %r\nqueue: %q, drop: %d"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.sendRawBytes</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>when true packets are serialized into a sequence of bytes before sending out</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.mtu</td>
+      <td>int</td>
+      <td>4470B</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.stopOperationExtraTime</td>
+      <td>double</td>
+      <td>-1s</td>
+      <td>
+<p>extra time after lifecycle stop operation finished</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.ppp.PppInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.PppInterface.html">pppIf</a>.<a title="inet.linklayer.ppp.Ppp" href="../../../inet4.4/doc/neddoc/inet.linklayer.ppp.Ppp.html">ppp</a>.stopOperationTimeout</td>
+      <td>double</td>
+      <td>2s</td>
+      <td>
+<p>timeout value for lifecycle stop operation</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.linklayer.contract.IEthernetInterface" href="../../../inet4.4/doc/neddoc/inet.linklayer.contract.IEthernetInterface.html">extEth</a>.bitrate</td>
+      <td>double</td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.serviceName</td>
+      <td>string</td>
+      <td>"UALCMP"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.requestQueueSize</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.subscriptionQueueSize</td>
+      <td>int</td>
+      <td>0</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.localAddress</td>
+      <td>string</td>
+      <td>""</td>
+      <td>
+<p>local address; may be left empty ("")</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.localPort</td>
+      <td>int</td>
+      <td>1000</td>
+      <td>
+<p>localPort number to listen on</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.dataTransferMode</td>
+      <td>string</td>
+      <td>"bytestream"</td>
+      <td>
+<p>bytestream for emulation</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.requestServiceTime</td>
+      <td>double</td>
+      <td>5us</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.subscriptionServiceTime</td>
+      <td>double</td>
+      <td>10us</td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.serverThreadClass</td>
+      <td>string</td>
+      <td>"simu5g.nodes.mec.MECPlatform.MECServices.MECServiceBase.SocketManager"</td>
+      <td>
+</td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.destPort</td>
+      <td>int</td>
+      <td>4000</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="simu5g.nodes.mec.UALCMP.UALCMPApp" href="simu5g.nodes.mec.UALCMP.UALCMPApp.html">ualcmpApp</a>.tos</td>
+      <td>int</td>
+      <td>-1</td>
+      <td>
+<p>if not -1, set the Type Of Service (IPv4) / Traffic Class (IPv6) field of sent packets to this value</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.udp.Udp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html">udp</a>.interfaceTableModule</td>
+      <td>string</td>
+      <td></td>
+      <td>
+<p>The path to the InterfaceTable module</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.udp.Udp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html">udp</a>.icmpModule</td>
+      <td>string</td>
+      <td>"^.ipv4.icmp"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.udp.Udp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html">udp</a>.icmpv6Module</td>
+      <td>string</td>
+      <td>"^.ipv6.icmpv6"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.udp.Udp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html">udp</a>.crcMode</td>
+      <td>string</td>
+      <td>"declared"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.udp.Udp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.udp.Udp.html">udp</a>.defaultMulticastLoop</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.crcMode</td>
+      <td>string</td>
+      <td>"declared"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.advertisedWindow</td>
+      <td>int</td>
+      <td>14*this.mss</td>
+      <td>
+<p>in bytes, corresponds with the maximal receiver buffer capacity (Note: normally, NIC queues should be at least this size)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.delayedAcksEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>delayed ACK algorithm (RFC 1122) enabled/disabled</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.nagleEnabled</td>
+      <td>bool</td>
+      <td>true</td>
+      <td>
+<p>Nagle's algorithm (RFC 896) enabled/disabled</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.limitedTransmitEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>Limited Transmit algorithm (RFC 3042) enabled/disabled (can be used for TcpReno/TcpTahoe/TcpNewReno/TcpNoCongestionControl)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.increasedIWEnabled</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>Increased Initial Window (RFC 3390) enabled/disabled</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.sackSupport</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>Selective Acknowledgment (RFC 2018, 2883, 3517) support (header option) (SACK will be enabled for a connection if both endpoints support it)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.windowScalingSupport</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>Window Scale (RFC 1323) support (header option) (WS will be enabled for a connection if both endpoints support it)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.windowScalingFactor</td>
+      <td>int</td>
+      <td>-1</td>
+      <td>
+<p>Window Scaling Factor to the power of 2. -1 indicates that manual window scaling is turned off.</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.timestampSupport</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>Timestamps (RFC 1323) support (header option) (TS will be enabled for a connection if both endpoints support it)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.mss</td>
+      <td>int</td>
+      <td>536</td>
+      <td>
+<p>Maximum Segment Size (RFC 793) (header option)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.msl</td>
+      <td>int</td>
+      <td>120s</td>
+      <td>
+<p>Maximum Segment Lifetime</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.tcpAlgorithmClass</td>
+      <td>string</td>
+      <td>"TcpReno"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.useDataNotification</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>turn the notifications for arrived data on or off</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.dupthresh</td>
+      <td>int</td>
+      <td>3</td>
+      <td>
+<p>used for TcpTahoe, TcpReno and SACK (RFC 3517) DO NOT change unless you really know what you are doing</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.initialSsthresh</td>
+      <td>int</td>
+      <td>0xFFFFFFFF</td>
+      <td>
+<p>initial value for Slow Start threshold used in TahoeRenoFamily. The initial value of ssthresh SHOULD be set arbitrarily high (e.g.,to the size of the largest possible advertised window) Without user interaction there is no limit...</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.stopOperationExtraTime</td>
+      <td>double</td>
+      <td>0s</td>
+      <td>
+<p>extra time after lifecycle stop operation finished</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.stopOperationTimeout</td>
+      <td>double</td>
+      <td>2s</td>
+      <td>
+<p>timeout value for lifecycle stop operation</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.ecnWillingness</td>
+      <td>bool</td>
+      <td>false</td>
+      <td>
+<p>true if willing to use ECN</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.transportlayer.tcp.Tcp" href="../../../inet4.4/doc/neddoc/inet.transportlayer.tcp.Tcp.html">tcp</a>.dctcpGamma</td>
+      <td>double</td>
+      <td>0.0625</td>
+      <td>
+<p>A fixed estimation gain for calculating dctcp_alpha (RFC 8257 4.2)</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">at</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"processed %p pk (%l)"</td>
+      <td>
+<p>determines the text that is written on top of the submodule</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">at</a>.forwardServiceRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">at</a>.forwardProtocolRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">tn</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"processed %p pk (%l)"</td>
+      <td>
+<p>determines the text that is written on top of the submodule</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">tn</a>.forwardServiceRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">tn</a>.forwardProtocolRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">nl</a>.displayStringTextFormat</td>
+      <td>string</td>
+      <td>"processed %p pk (%l)"</td>
+      <td>
+<p>determines the text that is written on top of the submodule</p>
+</td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">nl</a>.forwardServiceRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td><a title="inet.common.MessageDispatcher" href="../../../inet4.4/doc/neddoc/inet.common.MessageDispatcher.html">nl</a>.forwardProtocolRegistration</td>
+      <td>bool</td>
+      <td>true</td>
+      <td></td>
+   </tr>
+</table>
+<h3 class="subtitle">Source code</h3>
+<pre class="src">
+<span style="color: #800000; font-weight: bold; ">module</span><span style="color: #000000; "> </span><span style="color: #000000; ">UALCMP</span><span style="color: #000000; ">
+{
+    </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+        </span><span style="color: #000000; font-weight: bold; ">@networkNode</span><span style="color: #000000; ">();
+        </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;i=device/mainframe;bgb=1006.50995,692.76&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #cccccc; font-style: italic; ">//# Node specs
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">nodeType</span><span style="color: #000000; "> = </span><span style="color: #008000; ">&quot;MECOrchestrator&quot;</span><span style="color: #000000; ">;						</span><span style="color: #808080; font-style: italic; ">// DO NOT CHANGE
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">gateway</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;upf&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #808080; font-style: italic; ">// hostname of the reference orchestrator
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">string</span><span style="color: #000000; "> </span><span style="color: #000000; ">mecOrchestratorHostname</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;mecOrchestrator&quot;</span><span style="color: #000000; ">);
+
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">true</span><span style="color: #000000; ">);
+        </span><span style="color: #000080; font-weight: bold; ">bool</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">false</span><span style="color: #000000; ">);
+        *.</span><span style="color: #000000; ">interfaceTableModule</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #000000; ">absPath</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;.interfaceTable&quot;</span><span style="color: #000000; ">));
+</span><span style="color: #808080; font-style: italic; ">//        *.routingTableModule = default(&quot;^.ipv4.routingTable&quot;);
+</span><span style="color: #000000; ">
+        </span><span style="color: #000080; font-weight: bold; ">int</span><span style="color: #000000; "> </span><span style="color: #000000; ">numExtEthInterfaces</span><span style="color: #000000; "> = </span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">0</span><span style="color: #000000; ">); </span><span style="color: #808080; font-style: italic; ">//
+</span><span style="color: #000000; ">
+    </span><span style="color: #800000; font-weight: bold; ">gates</span><span style="color: #000000; ">:
+
+        </span><span style="color: #808080; font-style: italic; ">//to external networks (internet)
+</span><span style="color: #000000; ">        </span><span style="color: #000080; font-weight: bold; ">inout</span><span style="color: #000000; "> </span><span style="color: #000000; ">ppp</span><span style="color: #000000; ">[];
+
+        </span><span style="color: #000080; font-weight: bold; ">output</span><span style="color: #000000; "> </span><span style="color: #000000; ">toMecOrchestrator</span><span style="color: #000000; ">;
+        </span><span style="color: #000080; font-weight: bold; ">input</span><span style="color: #000000; "> </span><span style="color: #000000; ">fromMecOrchestrator</span><span style="color: #000000; ">;			</span><span style="color: #808080; font-style: italic; ">// connection to the ME App output gate
+</span><span style="color: #000000; ">
+    </span><span style="color: #800000; font-weight: bold; ">submodules</span><span style="color: #000000; ">:
+
+        </span><span style="color: #000000; ">interfaceTable</span><span style="color: #000000; ">: </span><span style="color: #000000; ">InterfaceTable</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=61.344,74.976;is=s&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# ppp modules
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//        pppIf[sizeof(ppp)]: PppInterface {
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//            @display(&quot;p=550,508&quot;);
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//        }
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">pppIf</span><span style="color: #000000; ">: </span><span style="color: #000000; ">PppInterface</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=446.832,506.688&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// ethernet interface used for communicating with external applications in emulation mode
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">extEth</span><span style="color: #000000; ">[</span><span style="color: #000000; ">numExtEthInterfaces</span><span style="color: #000000; ">]: &lt;</span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;ExtLowerEthernetInterface&quot;</span><span style="color: #000000; ">)&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">IEthernetInterface</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=641.712,506.688,row,150;q=txQueue&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Network layer module
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">ipv4</span><span style="color: #000000; ">: &lt;</span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;Ipv4NetworkLayer&quot;</span><span style="color: #000000; ">)&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">INetworkLayer</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=420.28,372.88;q=queue&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #000000; ">ipv6</span><span style="color: #000000; ">: &lt;</span><span style="color: #800000; font-weight: bold; ">default</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;Ipv6NetworkLayer&quot;</span><span style="color: #000000; ">)&gt; </span><span style="color: #800000; font-weight: bold; ">like</span><span style="color: #000000; "> </span><span style="color: #000000; ">INetworkLayer</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=657.28,374.46;q=queue&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Transport layer modules and corresponding application modules
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">		</span><span style="color: #808080; font-style: italic; ">// =============== UDP ============== //
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">ualcmpApp</span><span style="color: #000000; ">: </span><span style="color: #000000; ">UALCMPApp</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=549.69,74.045,row&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #000000; ">udp</span><span style="color: #000000; ">: </span><span style="color: #000000; ">Udp</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=459,217&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #000000; ">tcp</span><span style="color: #000000; ">: </span><span style="color: #000000; ">Tcp</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=627,217&quot;</span><span style="color: #000000; ">);
+        }
+
+        </span><span style="color: #808080; font-style: italic; ">// message dispatcher for SAP between application and transport layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">at</span><span style="color: #000000; ">: </span><span style="color: #000000; ">MessageDispatcher</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=550,146;b=600,5,,,,1&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// message dispatcher for SAP between transport and network layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">: </span><span style="color: #000000; ">MessageDispatcher</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=550,296;b=600,5,,,,1&quot;</span><span style="color: #000000; ">);
+        }
+        </span><span style="color: #808080; font-style: italic; ">// message dispatcher for SAP to link layer
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">: </span><span style="color: #000000; ">MessageDispatcher</span><span style="color: #000000; "> {
+            </span><span style="color: #800000; font-weight: bold; ">parameters</span><span style="color: #000000; ">:
+                </span><span style="color: #000000; font-weight: bold; ">@display</span><span style="color: #000000; ">(</span><span style="color: #008000; ">&quot;p=550,446;b=600,5,,,,1&quot;</span><span style="color: #000000; ">);
+        }
+
+    </span><span style="color: #800000; font-weight: bold; ">connections</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">allowunconnected</span><span style="color: #000000; ">:
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# UALCMP to transport layer connections
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">ualcmpApp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">ualcmpApp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">socketIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++;
+
+        </span><span style="color: #000000; ">ualcmpApp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">toMecOrchestrator</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">toMecOrchestrator</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ualcmpApp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">fromMecOrchestrator</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">fromMecOrchestrator</span><span style="color: #000000; ">;
+
+        </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">udp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">appIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">udp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">appOut</span><span style="color: #000000; ">;
+
+        </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">tcp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">appIn</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">at</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">tcp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">appOut</span><span style="color: #000000; ">;
+
+
+        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//# Transport layer to network layer connections
+</span><span style="color: #000000; ">        </span><span style="color: #cccccc; font-style: italic; ">//#
+</span><span style="color: #000000; ">        </span><span style="color: #000000; ">udp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ipOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">udp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ipIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++;
+
+        </span><span style="color: #000000; ">tcp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ipOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">tcp</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ipIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++;
+
+
+        </span><span style="color: #000000; ">ipv4</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ifIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ipv4</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ifOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; ">;
+
+        </span><span style="color: #000000; ">ipv4</span><span style="color: #000000; ">.</span><span style="color: #000000; ">transportIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ipv4</span><span style="color: #000000; ">.</span><span style="color: #000000; ">transportOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv4</span><span style="color: #000000; ">;
+
+        </span><span style="color: #000000; ">ipv6</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ifIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ipv6</span><span style="color: #000000; ">.</span><span style="color: #000000; ">ifOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; ">;
+
+        </span><span style="color: #000000; ">ipv6</span><span style="color: #000000; ">.</span><span style="color: #000000; ">transportIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; ">;
+        </span><span style="color: #000000; ">ipv6</span><span style="color: #000000; ">.</span><span style="color: #000000; ">transportOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">tn</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++ </span><span style="color: #800000; font-weight: bold; ">if</span><span style="color: #000000; "> </span><span style="color: #000000; ">hasIpv6</span><span style="color: #000000; ">;
+        </span><span style="color: #808080; font-style: italic; ">//
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//        for i=0..sizeof(ppp)-1 {
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//            pppIf[i].upperLayerOut --&gt; nl.in++;
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//            pppIf[i].upperLayerIn &lt;-- nl.out++;
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//            pppIf[i].phys &lt;--&gt; gtpEndpoint.pppg++;
+</span><span style="color: #000000; ">        </span><span style="color: #808080; font-style: italic; ">//        }
+</span><span style="color: #000000; ">
+        </span><span style="color: #000000; ">pppIf</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperLayerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">pppIf</span><span style="color: #000000; ">.</span><span style="color: #000000; ">upperLayerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++;
+        </span><span style="color: #000000; ">pppIf</span><span style="color: #000000; ">.</span><span style="color: #000000; ">phys</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">ppp</span><span style="color: #000000; ">++;
+
+        </span><span style="color: #800000; font-weight: bold; ">for</span><span style="color: #000000; "> </span><span style="color: #000000; ">i</span><span style="color: #000000; ">=</span><span style="color: #008000; ">0</span><span style="color: #000000; ">..</span><span style="color: #000000; ">numExtEthInterfaces</span><span style="color: #000000; ">-</span><span style="color: #008000; ">1</span><span style="color: #000000; "> {
+            </span><span style="color: #000000; ">extEth</span><span style="color: #000000; ">[</span><span style="color: #000000; ">i</span><span style="color: #000000; ">].</span><span style="color: #000000; ">upperLayerOut</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">--&gt;</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">in</span><span style="color: #000000; ">++;
+            </span><span style="color: #000000; ">extEth</span><span style="color: #000000; ">[</span><span style="color: #000000; ">i</span><span style="color: #000000; ">].</span><span style="color: #000000; ">upperLayerIn</span><span style="color: #000000; "> </span><span style="color: #800000; font-weight: bold; ">&lt;--</span><span style="color: #000000; "> </span><span style="color: #000000; ">nl</span><span style="color: #000000; ">.</span><span style="color: #000000; ">out</span><span style="color: #000000; ">++;
+        }
+
+
+
+
+}
+</span></pre>
+File: <a href="src-nodes-mec-UALCMP-UALCMP.ned.html">src/nodes/mec/UALCMP/UALCMP.ned</a>
+<hr><p class="footer"><a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top"><img src="by-sa.svg"></a> This documentation is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0" target="_top">Creative Commons license</a></p>
+
+
+    </div><!-- doc-content -->
+  </main>
+</div>
+
+<script type="text/javascript" src="material.min.js"></script>
+</body>
+</html>

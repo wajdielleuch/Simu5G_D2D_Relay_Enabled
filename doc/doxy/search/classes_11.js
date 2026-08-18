@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['radioentry_0',['RadioEntry',['../struct_i_channel_control_1_1_radio_entry.html',1,'IChannelControl']]],
+  ['rannodetable_1',['RanNodeTable',['../struct_ran_node_table.html',1,'']]],
+  ['receivingframestatus_2',['ReceivingFrameStatus',['../struct_mec_r_t_video_streaming_receiver_1_1_receiving_frame_status.html',1,'MecRTVideoStreamingReceiver']]],
+  ['receptionstatus_3',['ReceptionStatus',['../struct_multihop_d2_d_statistics_1_1_reception_status.html',1,'MultihopD2DStatistics']]],
+  ['rectangle_4',['Rectangle',['W:\omnetpp-6.0.1-windows-x86_64\omnetpp-6.0.1\/doc/api/structomnetpp_1_1cFigure_1_1Rectangle.html',1,'omnetpp::cFigure']]],
+  ['remoteantenna_5',['RemoteAntenna',['../struct_remote_antenna_set_1_1_remote_antenna.html',1,'RemoteAntennaSet']]],
+  ['remoteantennaset_6',['RemoteAntennaSet',['../class_remote_antenna_set.html',1,'']]],
+  ['remotetable_7',['RemoteTable',['../struct_remote_table.html',1,'']]],
+  ['remoteunitphydata_8',['RemoteUnitPhyData',['../struct_remote_unit_phy_data.html',1,'']]],
+  ['removerepeatsfilter_9',['RemoveRepeatsFilter',['W:\omnetpp-6.0.1-windows-x86_64\omnetpp-6.0.1\/doc/api/classomnetpp_1_1RemoveRepeatsFilter.html',1,'omnetpp']]],
+  ['request_10',['Request',['../struct_lte_scheduler_enb_1_1_request.html',1,'LteSchedulerEnb']]],
+  ['resourcedescriptor_11',['ResourceDescriptor',['../struct_resource_descriptor.html',1,'']]],
+  ['rgba_12',['RGBA',['W:\omnetpp-6.0.1-windows-x86_64\omnetpp-6.0.1\/doc/api/structomnetpp_1_1cFigure_1_1RGBA.html',1,'omnetpp::cFigure']]],
+  ['rlcfragdesc_13',['RlcFragDesc',['../struct_rlc_frag_desc.html',1,'']]],
+  ['rlcumrxwindowdesc_14',['RlcUmRxWindowDesc',['../struct_rlc_um_rx_window_desc.html',1,'']]],
+  ['rlcwindowdesc_15',['RlcWindowDesc',['../struct_rlc_window_desc.html',1,'']]],
+  ['rnicellinfo_16',['RNICellInfo',['../class_r_n_i_cell_info.html',1,'']]],
+  ['rniservice_17',['RNIService',['../class_r_n_i_service.html',1,'']]],
+  ['rtvideostreamingsender_18',['RTVideoStreamingSender',['../class_r_t_video_streaming_sender.html',1,'']]],
+  ['rtxnotification_19',['RtxNotification',['../class_rtx_notification.html',1,'']]],
+  ['runinfo_20',['RunInfo',['W:\omnetpp-6.0.1-windows-x86_64\omnetpp-6.0.1\/doc/api/structomnetpp_1_1cConfiguration_1_1RunInfo.html',1,'omnetpp::cConfiguration']]]
+];
