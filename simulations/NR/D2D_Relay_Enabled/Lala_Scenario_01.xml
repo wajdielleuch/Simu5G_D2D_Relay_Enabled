@@ -1,0 +1,18 @@
+<!--  NOT a mobility trace. This file is used by the ScenarioManager.  -->
+<scenario>
+<at t="0">
+
+<set-param module="ue[*].app[0]" par="PacketSize" value="1250"/>
+<set-param module="ue[*].app[0]" par="samplingTime" value="0.1s"/>
+
+</at>
+
+<at t="10">
+
+<set-param module="ue[*].app[0]" par="PacketSize" value="12500"/>
+<set-param module="ue[*].app[0]" par="samplingTime" value="0.001s"/>
+
+</at>
+
+
+</scenario>
